@@ -12,7 +12,18 @@ button,a{font:inherit;color:inherit} button{cursor:pointer;border:1px solid var(
 #status{flex:1;color:var(--muted);font-size:12px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:center}.primary{background:#31473c;border-color:#577461}.hiddenMark{color:var(--gold)}#prev,#next{min-width:48px}.icon{font-size:19px} #overview{display:none;position:absolute;inset:0;background:#111716;z-index:11;overflow:auto;padding:30px max(20px, 4vw)}#overview.open{display:block}#overview header{display:flex;align-items:center;justify-content:space-between;gap:15px}#overview h1{margin:0;font-size:24px}#overview p{color:var(--muted);margin:5px 0 20px}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}.thumb{display:block;text-align:left;background:#1a241f;border:1px solid var(--line);border-radius:10px;overflow:hidden;padding:0;white-space:normal}.thumb img{width:100%;aspect-ratio:16/9;object-fit:contain;background:#000;display:block}.thumb span{display:block;padding:9px 12px;font-size:12px;color:var(--muted)}.thumb strong{display:block;max-height:2.8em;overflow:hidden;color:var(--ink);font-size:13px}.thumb.current{border-color:#aecdb8;box-shadow:0 0 0 1px #aecdb8}.thumb.hidden{border-style:dashed}#hiddenGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}#hiddenList{margin-top:26px;border-top:1px solid var(--line);padding-top:16px}#hiddenList summary{cursor:pointer;color:var(--gold);font-weight:600}
 body.full #header,body.full #bar{position:absolute;left:0;right:0;opacity:0;transition:opacity .2s;pointer-events:none}body.full #header{top:0}body.full #bar{bottom:0}body.full #header:hover,body.full #bar:hover,body.full.showControls #header,body.full.showControls #bar,body.full:focus-within #header,body.full:focus-within #bar{opacity:1;pointer-events:auto}body.full #main{height:100%}body.full #progress{opacity:0} 
 @media(max-width:690px){#header{padding:0 10px;gap:5px}.kicker{display:none}.deckTitle{font-size:13px}#pagenum{font-size:11px}#bar{gap:5px;padding:8px;min-height:58px;height:58px}button{padding:.4rem .5rem;font-size:12px}#status{display:none}#notes{position:absolute;right:0;height:100%;width:min(90vw,360px);z-index:8;box-shadow:-5px 0 20px #0006}#grid{grid-template-columns:repeat(2,minmax(120px,1fr));gap:8px}#overview{padding:20px 12px}#prev,#next{min-width:36px}.wide{display:none}}
-#ytOverlay{display:none;position:fixed;inset:0;z-index:9999;background:#050706f7;align-items:center;justify-content:center;flex-direction:column;gap:9px;padding:48px 18px 20px}#ytOverlay.open{display:flex}#ytOverlay iframe{width:min(94vw,calc(83vh * 16 / 9));height:auto;aspect-ratio:16/9;max-height:83vh;border:0;background:#000}#ytClose{position:absolute;top:12px;right:14px;color:white}#ytWatch{color:#b4e0cb;font-size:14px}#ytGuide{font-size:12px;color:#babfbd}</style></head>
+#ytOverlay{display:none;position:fixed;inset:0;z-index:9999;background:#050706f7;align-items:center;justify-content:center;flex-direction:column;gap:9px;padding:48px 18px 20px}#ytOverlay.open{display:flex}#ytOverlay iframe{width:min(94vw,calc(83vh * 16 / 9));height:auto;aspect-ratio:16/9;max-height:83vh;border:0;background:#000}#ytClose{position:absolute;top:12px;right:14px;color:white}#ytWatch{color:#b4e0cb;font-size:14px}#ytGuide{font-size:12px;color:#babfbd}
+/* Responsive viewport fit: stage dimensions reflect its actual iframe/fullscreen viewport. */
+#stage{width:100%;height:100%;height:100dvh;inset:0;min-width:0;min-height:0}
+#main,body.full #main{flex:1 1 0;min-height:0;min-width:0;height:auto}
+#view{flex:1 1 0;min-height:0;min-width:0}
+#canvas{position:absolute;left:50%;top:50%;margin:0;transform-origin:center}
+#canvas img{object-fit:contain}
+#header .deckTitle{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#pagenum{flex-shrink:0;white-space:nowrap}
+#bar button{flex-shrink:0}
+@media(max-width:480px){#bar{height:auto;min-height:58px;flex-wrap:wrap;row-gap:5px;align-content:center}#header{gap:6px}}
+</style></head>
 <body><div id="stage"><header id="header"><span class="kicker">PRODUCT LIBRARY · AMWAY</span><span class="deckTitle">스카이 & 블루</span><span id="pagenum"></span></header>
 <main id="main"><div id="view" aria-label="원본 발표 화면"><div id="canvas"><img id="slide" alt="원본 슬라이드"><img id="overlay" alt="" aria-hidden="true"><video id="mediaPlayer" playsinline controls preload="none" style="display:none;position:absolute;inset:0;width:100%;height:100%;background:#000;z-index:5;object-fit:contain"></video><a id="videoBadge" class="videoBadge" href="#" target="_blank" rel="noopener noreferrer" aria-label="원본 온라인 동영상 열기" title="원본 온라인 동영상 열기">▶</a></div></div><aside id="notes"><div class="notesTitle">원본 발표자 노트</div><div id="notesText"></div><div class="detail" id="notesDetail"></div></aside></main>
 <footer id="bar"><button id="prev" aria-label="이전" title="이전 (←)">←</button><button id="next" class="primary" aria-label="다음" title="다음 (→, 스페이스)">다음 →</button><span id="status"></span><button id="zoomOut" title="축소 (-)">−</button><button id="zoomReset" title="확대 초기화 (0)">100%</button><button id="zoomIn" title="확대 (+)">+</button><button id="map" title="전체 슬라이드 (O)">전체</button><button id="note" title="발표자 노트 (N)">노트</button><button id="full" title="전체 화면 (F)">⛶ <span class="wide">전체 화면</span></button></footer><div id="progress"></div></div>
@@ -24,10 +35,19 @@ const $=id=>document.getElementById(id);const mediaUrl=u=>u.startsWith('media/')
 const visible=slides.map((s,i)=>s.hidden?null:i).filter(i=>i!==null);
 let mediaPlayed=false,mediaOpen=false;let i=visible[0],b=0,z=1,dx=0,dy=0,fadeRun=0,drag=null,skipClick=false,hideTimer=0,mapBuilt=false;
 const frame=s=>images[s.frame-1];
-function fit(){let v=$('view'),ratio=DATA.ratio,w=Math.min(v.clientWidth,v.clientHeight*ratio),h=w/ratio;$('canvas').style.width=w+'px';$('canvas').style.height=h+'px';applyTransform()}
-function applyTransform(){$('canvas').style.transform='translate('+dx+'px,'+dy+'px) scale('+z+')';$('zoomReset').textContent=Math.round(z*100)+'%'}
+let fitWidth=-1,fitHeight=-1,fitRatio=-1;
+function fit(force=false){
+ const v=$('view'),canvas=$('canvas'),rawRatio=Number(DATA.ratio),ratio=rawRatio>0&&Number.isFinite(rawRatio)?rawRatio:16/9;
+ const vw=v.clientWidth,vh=v.clientHeight;
+ if(force===true||vw!==fitWidth||vh!==fitHeight||ratio!==fitRatio){z=1;dx=dy=0;drag=null;skipClick=false}
+ if(vw<=0||vh<=0){applyTransform();return}
+ fitWidth=vw;fitHeight=vh;fitRatio=ratio;
+ const w=Math.min(vw,vh*ratio),h=w/ratio;
+ canvas.style.width=w+'px';canvas.style.height=h+'px';applyTransform();
+}
+function applyTransform(){$('canvas').style.transform='translate(-50%,-50%) translate('+dx+'px,'+dy+'px) scale('+z+')';$('zoomReset').textContent=Math.round(z*100)+'%'}
 function zoom(f){z=Math.max(1,Math.min(5,z*f));if(z===1){dx=dy=0}applyTransform()}
-function reset(){z=1;dx=dy=0;applyTransform()}
+function reset(){fit(true)}
 function setImg(next,duration=0){const id=++fadeRun, img=$('slide'),ov=$('overlay');ov.style.transition='none';ov.style.opacity='0';if(duration && img.getAttribute('src') && img.src!==next){ov.src=next;const run=()=>{if(id!==fadeRun)return;ov.style.transition='opacity '+duration+'ms linear';requestAnimationFrame(()=>{if(id===fadeRun)ov.style.opacity='1'});setTimeout(()=>{if(id!==fadeRun)return;img.src=next;ov.style.transition='none';ov.style.opacity='0'},duration+50)};if(ov.complete && ov.naturalWidth)run();else ov.onload=run}else{img.src=next}}
 function update(duration=0){const s=slides[i], pos=visible.indexOf(i), f=s.frames[b];setImg(frame(f),duration);
  $('pagenum').textContent=s.hidden?'숨김 · 원본 '+s.origin+'번':(pos+1)+' / '+visible.length+' · 원본 '+s.origin+'번';
@@ -54,17 +74,24 @@ function showMap(){if(!mapBuilt){slides.forEach((s,j)=>{const btn=document.creat
  $('overview').classList.add('open');for(const el of document.querySelectorAll('.thumb'))el.classList.toggle('current',Number(el.dataset.index)===i);$('closeOverview').focus()}
 function hideMap(){$('overview').classList.remove('open')}
 function toggleMap(){$('overview').classList.contains('open')?hideMap():showMap()}
-async function toggleFull(){try{if(!document.fullscreenElement&&!document.webkitFullscreenElement){if(document.documentElement.requestFullscreen)await document.documentElement.requestFullscreen();else if(document.documentElement.webkitRequestFullscreen)document.documentElement.webkitRequestFullscreen();else throw new Error('no fullscreen')}else if(document.exitFullscreen)await document.exitFullscreen();else document.webkitExitFullscreen()}catch(e){document.body.classList.toggle('full');fit();showControls()}}
-function syncFull(){document.body.classList.toggle('full',!!(document.fullscreenElement||document.webkitFullscreenElement));fit();showControls()}
+async function toggleFull(){try{if(!document.fullscreenElement&&!document.webkitFullscreenElement){if(document.documentElement.requestFullscreen)await document.documentElement.requestFullscreen();else if(document.documentElement.webkitRequestFullscreen)document.documentElement.webkitRequestFullscreen();else throw new Error('no fullscreen')}else if(document.exitFullscreen)await document.exitFullscreen();else document.webkitExitFullscreen()}catch(e){document.body.classList.toggle('full');fit(true);showControls()}}
+function syncFull(){document.body.classList.toggle('full',!!(document.fullscreenElement||document.webkitFullscreenElement));fit(true);showControls()}
 function showControls(){document.body.classList.add('showControls');clearTimeout(hideTimer);hideTimer=setTimeout(()=>document.body.classList.remove('showControls'),2300)}
-document.addEventListener('fullscreenchange',syncFull);document.addEventListener('webkitfullscreenchange',syncFull);window.addEventListener('resize',fit);
-new ResizeObserver(fit).observe($('view'));
+document.addEventListener('fullscreenchange',syncFull);document.addEventListener('webkitfullscreenchange',syncFull);window.addEventListener('resize',()=>fit(true));
+if(window.visualViewport)window.visualViewport.addEventListener('resize',()=>fit(true));
+new ResizeObserver(()=>fit()).observe($('view'));
 $('prev').onclick=prev;$('next').onclick=next;$('map').onclick=toggleMap;$('closeOverview').onclick=hideMap;$('note').onclick=toggleNotes;$('full').onclick=toggleFull;$('zoomIn').onclick=()=>zoom(1.25);$('zoomOut').onclick=()=>zoom(.8);$('zoomReset').onclick=reset;
 document.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey||e.target?.tagName==='INPUT')return;const k=e.key.toLowerCase();if(e.target?.tagName==='A'&&k==='enter')return;
- if(['arrowright','arrowdown','pagedown',' ','enter','arrowleft','arrowup','pageup','home','end','o','m','n','f','+','=','-','0','escape'].includes(k)){e.preventDefault();if(k==='escape'){if(mediaOpen){closeMedia();return}if($('overview').classList.contains('open'))hideMap();else if($('notes').classList.contains('open'))toggleNotes();else if(z>1)reset();else if(document.body.classList.contains('full')&&!document.fullscreenElement){document.body.classList.remove('full');fit()}}else if(['arrowright','arrowdown','pagedown',' ','enter'].includes(k))next();else if(['arrowleft','arrowup','pageup'].includes(k))prev();else if(k==='home')toggleMap();else if(k==='end')go(visible[visible.length-1]);else if(k==='o'||k==='m')toggleMap();else if(k==='n')toggleNotes();else if(k==='f')toggleFull();else if(k==='+'||k==='=')zoom(1.25);else if(k==='-')zoom(.8);else if(k==='0')reset();showControls()}});
+ if(['arrowright','arrowdown','pagedown',' ','enter','arrowleft','arrowup','pageup','home','end','o','m','n','f','+','=','-','0','escape'].includes(k)){e.preventDefault();if(k==='escape'){if(mediaOpen){closeMedia();return}if($('overview').classList.contains('open'))hideMap();else if($('notes').classList.contains('open'))toggleNotes();else if(z>1)reset();else if(document.body.classList.contains('full')&&!document.fullscreenElement){document.body.classList.remove('full');fit(true)}}else if(['arrowright','arrowdown','pagedown',' ','enter'].includes(k))next();else if(['arrowleft','arrowup','pageup'].includes(k))prev();else if(k==='home')toggleMap();else if(k==='end')go(visible[visible.length-1]);else if(k==='o'||k==='m')toggleMap();else if(k==='n')toggleNotes();else if(k==='f')toggleFull();else if(k==='+'||k==='=')zoom(1.25);else if(k==='-')zoom(.8);else if(k==='0')reset();showControls()}});
 $('view').addEventListener('wheel',e=>{e.preventDefault();zoom(e.deltaY<0?1.12:.89)},{passive:false});$('view').addEventListener('pointerdown',e=>{if(e.target.closest('a,video'))return;drag={x:e.clientX,y:e.clientY,dx,dy};skipClick=false;if(z>1)$('view').setPointerCapture(e.pointerId)});
 $('view').addEventListener('pointermove',e=>{showControls();if(drag&&z>1){const mx=e.clientX-drag.x,my=e.clientY-drag.y;if(Math.abs(mx)+Math.abs(my)>5)skipClick=true;dx=drag.dx+mx;dy=drag.dy+my;applyTransform()}});
 $('view').addEventListener('pointerup',e=>{if(!drag)return;let x=e.clientX-drag.x;if(z===1&&Math.abs(x)>45){skipClick=true;x<0?next():prev()}drag=null});
 $('view').addEventListener('pointercancel',()=>{drag=null});$('view').addEventListener('click',e=>{if(e.target.closest('a,video'))return;if(!skipClick&&z===1)next();skipClick=false});document.addEventListener('mousemove',showControls);
-$('findPage').addEventListener('input',()=>{let q=$('findPage').value.trim().toLowerCase();document.querySelectorAll('.thumb').forEach(el=>{let s=slides[Number(el.dataset.index)];el.style.display=(!q||String(s.origin)===q||(s.title+' '+(s.search||'')+' '+s.notes).toLowerCase().includes(q))?'':'none'})});if(slides.every(s=>!s.hidden))$('hiddenList').style.display='none';fit();update();showControls();
+$('findPage').addEventListener('input',()=>{let q=$('findPage').value.trim().toLowerCase();document.querySelectorAll('.thumb').forEach(el=>{let s=slides[Number(el.dataset.index)];el.style.display=(!q||String(s.origin)===q||(s.title+' '+(s.search||'')+' '+s.notes).toLowerCase().includes(q))?'':'none'})});if(slides.every(s=>!s.hidden))$('hiddenList').style.display='none';// Accept only the actual embedding parent, and only the same origin (opaque file: origins use source identity).
+window.addEventListener('message',e=>{
+ const localFile=location.protocol==='file:'&&e.origin==='null';
+ if(window.parent===window||e.source!==window.parent||!(e.origin===location.origin||localFile))return;
+ if(e.data&&e.data.type==='presentation:fit'){fit(true);showControls()}
+});
+fit(true);update();showControls();
 </script></body></html>

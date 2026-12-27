@@ -57,14 +57,17 @@ kbd{font-family:inherit;background:#ffffff08;border:1px solid #ffffff26;color:#d
 
 /* Viewer: deck retains original document, keyboard and fullscreen. */
 #viewer[hidden],#home[hidden]{display:none!important}
-#viewer{height:100dvh;min-height:0;display:flex;flex-direction:column;background:#0b1620}
+#viewer{height:100vh;height:100dvh;min-height:0;display:flex;flex-direction:column;background:#0b1620}
 .viewerbar{height:45px;flex:none;border-bottom:1px solid #ffffff24;display:flex;align-items:center;gap:16px;background:#101c24;padding:0 16px;z-index:1}
 .back{display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:12px;font-weight:650;padding:7px 9px;border-radius:6px;border:1px solid #ffffff28;background:#172830}
 .back:hover{background:#2d4450}
 #viewerTitle{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;color:#c0d0d0;font-weight:600;text-align:center}
 #openFile{font-size:12px;color:#bed6c9;white-space:nowrap;padding:6px;background:none;border:0}
 #openFile:hover{text-decoration:underline}
-#deckFrame{display:block;border:0;width:100%;height:100%;flex:1;min-height:0;background:#101c24}
+#deckFrame{display:block;border:0;width:100%;height:0;flex:1 1 0;min-height:0;min-width:0;background:#101c24}
+#deckFrame:fullscreen{width:100%!important;height:100%!important;position:fixed;inset:0;background:#101c24}
+#fitFrame,#presentFullscreen{font-size:12px;color:#e2ece6;white-space:nowrap;padding:6px 9px;background:#233d43;border:1px solid #ffffff28;border-radius:6px;flex:none} #fitFrame:hover,#presentFullscreen:hover{background:#39545b} #presentFullscreen{background:#315349}
+@media(max-width:540px){#fitFrame,#presentFullscreen{font-size:10px;padding:5px 6px}.viewerbar #viewerTitle{min-width:0}.viewerbar #openFile{font-size:10px}}
 html.viewing,html.viewing body{overflow:hidden;height:100%}
 body.viewing{overflow:hidden}
 .noscript{padding:20px;border:1px solid #ffffff24;border-radius:10px;margin-bottom:18px}
@@ -117,7 +120,7 @@ body.viewing{overflow:hidden}
   <footer class="footer">PRESENTATION COLLECTION / DEC 2026</footer>
 </main>
 <section id="viewer" hidden aria-label="현재 발표">
-  <header class="viewerbar"><a id="back" href="#" class="back" aria-label="발표 라이브러리로 돌아가기">← 라이브러리</a><span id="viewerTitle"></span><button id="openFile" type="button" title="이 발표를 별도 탭에서 엽니다">단독 열기 ↗</button></header>
+  <header class="viewerbar"><a id="back" href="#" class="back" aria-label="발표 라이브러리로 돌아가기">← 라이브러리</a><span id="viewerTitle"></span><button id="fitFrame" type="button" title="현재 슬라이드 전체 맞춤 (0)">화면 맞춤</button><button id="presentFullscreen" type="button" title="발표 화면 전체화면으로 보기">전체화면 ⛶</button><button id="openFile" type="button" title="이 발표를 별도 탭에서 엽니다">단독 열기 ↗</button></header>
   <iframe id="deckFrame" title="발표" allow="fullscreen; autoplay; encrypted-media; picture-in-picture" allowfullscreen tabindex="0"></iframe>
 </section>
 <!-- A new presentation is one more manifest item. All local decks should be self-contained. -->
@@ -276,7 +279,23 @@ document.getElementById("openFile").addEventListener("click",()=>{
   window.open(objectURL,"_blank","noopener,noreferrer");
  } else window.open(byId[active].file,"_blank","noopener,noreferrer");
 });
-frame.addEventListener("load",()=>{if(active)frame.focus()});
+function fitCurrent(){
+ if(!active||!frame.contentWindow)return;
+ frame.contentWindow.postMessage({type:"presentation:fit"},location.origin==="null"?"*":location.origin);
+ frame.focus({preventScroll:true});
+}
+document.getElementById("fitFrame").addEventListener("click",fitCurrent);
+document.getElementById("presentFullscreen").addEventListener("click",async()=>{
+ if(!active)return;
+ try{
+  if(document.fullscreenElement){await document.exitFullscreen();}
+  else if(frame.requestFullscreen){await frame.requestFullscreen();}
+  else if(frame.webkitRequestFullscreen){frame.webkitRequestFullscreen();}
+  else {window.open(byId[active].file,"_blank","noopener,noreferrer");return;}
+  fitCurrent();
+ }catch(err){console.warn("전체화면 전환 실패",err);fitCurrent();}
+});
+frame.addEventListener("load",()=>{if(active){frame.focus({preventScroll:true});}});
 window.addEventListener("hashchange",route);
 
 window.addEventListener('keydown',e=>{
