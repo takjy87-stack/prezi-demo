@@ -14,8 +14,8 @@
 .question .kick{font-size:clamp(11px,1.15vw,16px)}
 .detail-pane{position:absolute;right:3%;top:7%;width:48%;height:86%;z-index:6;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:7px;padding:clamp(8px,1.2vw,20px);border:1px solid #d9c1827a;border-radius:20px;background:#0b281eea;box-shadow:0 20px 60px #0007;animation:arrive .65s ease both;pointer-events:none}
 .detail-pane h3{margin:0;font-size:clamp(14px,1.65vw,25px);font-weight:750;color:var(--gold);letter-spacing:-.035em}
-.detail-pane .detail-visual{width:100%;height:100%;min-height:0;display:grid;place-items:center}
-.detail-pane .detail-visual{overflow:hidden}.detail-pane svg{width:100%;height:100%;max-height:100%;overflow:visible;display:block;transform-origin:center center;will-change:transform}
+.detail-pane .detail-visual{width:100%;height:100%;min-height:0;display:grid;place-items:center;overflow:hidden;border-radius:14px}
+.detail-pane .detail-visual>svg{width:100%;height:100%;max-height:100%;overflow:visible;display:block;transform-origin:center center;will-change:transform}
 .detail-pane p{font-size:clamp(10px,1vw,14px);line-height:1.35;margin:0;color:#cbd8cb}
 .detail-pane a{color:var(--gold);pointer-events:auto;text-decoration:none;font-weight:700}.detail-pane a:hover{text-decoration:underline}
 .mapintro{width:29%}.chapterlist{width:min(24%,340px)}
@@ -43,10 +43,10 @@ const svgStart=(view='0 0 900 675')=>`<svg viewBox="${view}" preserveAspectRatio
 const atlasSymbol=`<image href="${ATLAS}" width="900" height="675" preserveAspectRatio="xMidYMid meet"/>`;
 const niddk='https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works';
 const barrierRef='https://pmc.ncbi.nlm.nih.gov/articles/PMC8772550/';
-function anatomyDetail(){return svgStart()+`<svg x="0" y="0" width="900" height="675" viewBox="115 60 670 570" preserveAspectRatio="xMidYMid meet">${atlasSymbol}</svg>`+svgLabel('간',22,252,385,287,'left',105)+svgLabel('문맥 혈관',18,340,420,333,'left',145)+svgLabel('췌장',736,342,491,371,'right',130)+svgLabel('소장',736,450,460,477,'right',130)+svgLabel('대장',30,518,350,500,'left',105)+'</svg>'}
+function anatomyDetail(){return svgStart('0 110 900 565')+`<svg x="0" y="0" width="900" height="675" viewBox="115 60 670 570" preserveAspectRatio="xMidYMid meet">${atlasSymbol}</svg>`+svgLabel('간',22,252,385,287,'left',105)+svgLabel('문맥 혈관',18,340,420,333,'left',145)+svgLabel('췌장',736,342,491,371,'right',130)+svgLabel('소장',736,450,460,477,'right',130)+svgLabel('대장',30,518,350,500,'left',105)+'</svg>'}
 function gutDetail(){return svgStart('0 0 900 600')+`<rect x="132" y="9" width="636" height="582" rx="28" fill="#112f25"/><svg x="145" y="18" width="610" height="564" viewBox="327 341 245 245" preserveAspectRatio="xMidYMid meet">${atlasSymbol}</svg>`+svgLabel('대장',12,431,258,324,'left',120)+svgLabel('소장',756,252,476,282,'right',120)+'</svg>'}
-function barrierDetail(){return svgStart('0 0 900 600')+`<image href="${MICRO[1]}" x="205" y="0" width="300" height="600" preserveAspectRatio="xMidYMid meet"/>`+svgLabel('장내 미생물',600,75,455,100,'right',190)+svgLabel('점액층',600,137,458,144,'right',150)+svgLabel('세포 연결부',600,240,438,247,'right',190)+svgLabel('상피세포',600,316,451,313,'right',160)+svgLabel('혈관',600,441,452,478,'right',130)+'</svg>'}
-function simpleMicro(k){return svgStart('0 0 900 600')+`<image href="${MICRO[k]}" x="300" y="0" width="300" height="600" preserveAspectRatio="xMidYMid meet"/></svg>`}
+function barrierDetail(){return svgStart('0 0 900 600')+`<image href="${MICRO[1]}" x="300" y="0" width="300" height="600" preserveAspectRatio="xMidYMid meet"/>`+svgLabel('장내 미생물',620,75,550,100,'right',190)+svgLabel('점액층',620,137,553,144,'right',150)+svgLabel('세포 연결부',620,240,533,247,'right',190)+svgLabel('상피세포',620,316,546,313,'right',160)+svgLabel('혈관',620,441,547,478,'right',130)+'</svg>'}
+function simpleMicro(k){return svgStart('0 0 900 600')+`<image href="${MICRO[k]}" x="0" y="0" width="900" height="600" preserveAspectRatio="xMidYMid slice"/></svg>`}
 function renderDetail(i){const pane=$('detailPane');pane.hidden=false;let title,visual,caption,label;
  if(i===17||i===18){title='장벽 확대 · 안쪽에서 보는 기본 구조';visual=barrierDetail();label='장내 미생물, 점액층, 상피세포, 세포 연결부, 혈관';caption=`AI 교육용 구조 개념도 (실제 조직사진 아님) · <a href="${barrierRef}" target="_blank" rel="noopener noreferrer">장벽 구조 출처</a>`;}
  else if(i===14||i===15||i===16||i===19){title='장 확대 · 소장과 대장';visual=gutDetail();label='소장과 대장의 위치 비교';caption=`소장: 대부분의 영양소 흡수 · 대장: 수분 흡수 및 대변 형성. <a href="${niddk}" target="_blank" rel="noopener noreferrer">NIDDK</a> · 교육용 개념도`;}
