@@ -27,7 +27,13 @@ header,footer{display:flex;align-items:center;gap:8px;padding:9px 12px;backgroun
 .inline-ink .ink-source{padding:2px 5px;margin-top:2px}
 @media(max-width:550px){.inline-ink .ink-red{font-size:14px}.inline-ink .ink-diagram{width:40%!important;max-width:40%}.inline-ink .ink-band{padding:3px 4%}}
 #notesSourceLabel{font-size:10px;color:#e5ca92;white-space:nowrap}#notesSourceLabel[hidden]{display:none!important}@media(max-width:550px){#notesSourceLabel{font-size:9px}}
-.request-btn{background:#4a654c!important;border-color:#91af85!important;color:#f2f8eb!important;font-weight:750;white-space:nowrap}.request-btn:hover{background:#5d7b5e!important}@media(max-width:550px){.request-btn{font-size:12px;padding:6px 7px}} </style></head><body><div id="stage"><header><strong>THE CHOICE · 2026 겨울 Vol.76</strong><span id="notesSourceLabel" hidden>Vol.72 개인 학습 필기</span><span id="pageLabel">준비 중</span><button id="viewMode" class="mode" aria-label="한 쪽 보기로 전환">두 쪽 보기</button><button id="allNotes" disabled aria-label="카탈로그 위에 필기 표시" aria-pressed="false">✎ 필기 OFF</button><button id="notesArchive" disabled aria-label="이전 필기 원본 보관함 열기">원본 보관함</button><button id="oldView" aria-label="기존 카탈로그 보기">기존 보기</button></header><main id="view"><div id="book" aria-label="카탈로그 펼침면"></div><div id="status">카탈로그 불러오는 중…</div></main><footer><button id="prev" aria-label="이전 페이지">◀ 이전</button><button id="next" aria-label="다음 페이지" class="mode">다음 ▶</button><input type="number" id="jump" min="1" aria-label="원본 페이지 번호" placeholder="쪽"><button id="goPage" aria-label="입력한 페이지로 이동">이동</button><button id="minus" aria-label="축소">−</button><button id="zoomLabel" aria-label="화면 맞춤">100%</button><button id="plus" aria-label="확대">＋</button><button id="full" aria-label="전체 화면">⛶</button><button id="choiceRequest" class="request-btn" aria-label="현재 초이스 페이지 필기·제품 정보 추가 또는 수정 요청">＋ 추가 요청</button></footer></div>
+.request-btn{background:#4a654c!important;border-color:#91af85!important;color:#f2f8eb!important;font-weight:750;white-space:nowrap}.request-btn:hover{background:#5d7b5e!important}@media(max-width:550px){.request-btn{font-size:12px;padding:6px 7px}} 
+#catalogSearch{display:flex;align-items:center;gap:7px;flex-wrap:wrap;padding:7px 12px;background:#192d31;border-bottom:1px solid var(--line);flex:none}
+#catalogQuery,#catalogResults{min-width:0;background:#20363c;border:1px solid #54746b;border-radius:8px;color:var(--ink);font:inherit;padding:7px 9px}
+#catalogQuery{flex:1 1 180px;max-width:380px}#catalogResults{flex:1 1 180px;max-width:460px}#catalogCount{color:var(--mint);font-size:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
+#catalogResults[hidden]{display:none!important}#catalogSearch button{padding:7px 10px}
+@media(max-width:550px){#catalogSearch{gap:5px;padding:5px 6px}#catalogQuery{flex:1 1 125px;max-width:none;font-size:14px;padding:6px 8px}#catalogResults{flex:1 1 100%;max-width:none;font-size:12px;padding:5px 8px}#catalogSearch button{padding:6px 8px}#catalogCount{font-size:11px}}
+</style></head><body><div id="stage"><header><strong>THE CHOICE · 2026 겨울 Vol.76</strong><span id="notesSourceLabel" hidden>Vol.72 개인 학습 필기</span><span id="pageLabel">준비 중</span><button id="viewMode" class="mode" aria-label="한 쪽 보기로 전환">두 쪽 보기</button><button id="allNotes" disabled aria-label="카탈로그 위에 필기 표시" aria-pressed="false">✎ 필기 OFF</button><button id="notesArchive" disabled aria-label="이전 필기 원본 보관함 열기">원본 보관함</button><button id="oldView" aria-label="기존 카탈로그 보기">기존 보기</button></header><form id="catalogSearch" role="search" aria-label="초이스 카탈로그 검색"><input id="catalogQuery" type="search" placeholder="제품명·제품코드 검색" aria-label="초이스 제품명 또는 제품코드 검색" autocomplete="off" enterkeyhint="search"><button id="catalogFind" type="submit">검색</button><button type="button" id="catalogPrev" aria-label="이전 검색 결과" disabled>◀ 결과</button><button type="button" id="catalogNext" aria-label="다음 검색 결과" disabled>결과 ▶</button><span id="catalogCount" role="status" aria-live="polite">전체 카탈로그</span><button type="button" id="catalogClear" aria-label="검색 초기화">초기화</button><select id="catalogResults" aria-label="검색 결과 페이지 선택" hidden></select></form><main id="view"><div id="book" aria-label="카탈로그 펼침면"></div><div id="status">카탈로그 불러오는 중…</div></main><footer><button id="prev" aria-label="이전 페이지">◀ 이전</button><button id="next" aria-label="다음 페이지" class="mode">다음 ▶</button><input type="number" id="jump" min="1" aria-label="원본 페이지 번호" placeholder="쪽"><button id="goPage" aria-label="입력한 페이지로 이동">이동</button><button id="minus" aria-label="축소">−</button><button id="zoomLabel" aria-label="화면 맞춤">100%</button><button id="plus" aria-label="확대">＋</button><button id="full" aria-label="전체 화면">⛶</button><button id="choiceRequest" class="request-btn" aria-label="현재 초이스 페이지 필기·제품 정보 추가 또는 수정 요청">＋ 추가 요청</button></footer></div>
 <script>
 "use strict";const $=s=>document.getElementById(s),view=$("view"),book=$("book");let data=null,position=0,zoom=1,spread=true,pending=0,searchFocus=false,requestContext=null;
 function shown(){if(!data)return [];let n= data.slides.length;if(!spread||position===0)return[position];let first=position%2===1?position:position-1;return first+1<n?[first,first+1]:[first]}
@@ -36,10 +42,74 @@ function render(){if(!data)return;const pages=shown();book.replaceChildren();for
 function go(p,focus=true){if(!Number.isFinite(p))return;requestContext=null;if(!data){pending=p;return}position=Math.max(0,Math.min(data.slides.length-1,Math.trunc(p)));searchFocus=focus;zoom=1;render()}
 function move(dir){if(!data)return;let p=shown();if(dir>0&&p.at(-1)<data.slides.length-1)go(p.at(-1)+1,false);if(dir<0&&p[0]>0)go(p[0]-1,false)}
 $("prev").onclick=()=>move(-1);$("next").onclick=()=>move(1);$("viewMode").onclick=()=>{spread=!spread;$("viewMode").textContent=spread?"두 쪽 보기":"한 쪽 보기";$("viewMode").setAttribute("aria-label",spread?"한 쪽 보기로 전환":"두 쪽 보기로 전환");zoom=1;render()};$("goPage").onclick=()=>go(Number($("jump").value)-1);$("jump").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();go(Number($("jump").value)-1)}});$("minus").onclick=()=>{zoom=Math.max(1,zoom/1.25);updateFit()};$("plus").onclick=()=>{zoom=Math.min(4,zoom*1.25);updateFit()};$("zoomLabel").onclick=()=>{zoom=1;updateFit()};$("full").onclick=()=>{if(document.fullscreenElement)document.exitFullscreen?.();else document.documentElement.requestFullscreen?.()};$("oldView").onclick=()=>window.open("products/choice.html","_blank","noopener,noreferrer");
-document.addEventListener("keydown",e=>{if(e.target?.tagName==="INPUT"||e.ctrlKey||e.metaKey||e.altKey)return;if(["ArrowRight","PageDown"," ","ArrowLeft","PageUp","Home","End","0"].includes(e.key)){e.preventDefault();if(["ArrowRight","PageDown"," "].includes(e.key))move(1);else if(["ArrowLeft","PageUp"].includes(e.key))move(-1);else if(e.key==="Home")go(0,false);else if(e.key==="End"&&data)go(data.slides.length-1,false);else{zoom=1;updateFit()}}});
+document.addEventListener("keydown",e=>{if(["INPUT","SELECT","TEXTAREA","BUTTON"].includes(e.target?.tagName)||e.ctrlKey||e.metaKey||e.altKey)return;if(["ArrowRight","PageDown"," ","ArrowLeft","PageUp","Home","End","0"].includes(e.key)){e.preventDefault();if(["ArrowRight","PageDown"," "].includes(e.key))move(1);else if(["ArrowLeft","PageUp"].includes(e.key))move(-1);else if(e.key==="Home")go(0,false);else if(e.key==="End"&&data)go(data.slides.length-1,false);else{zoom=1;updateFit()}}});
 window.addEventListener("message",e=>{if(e.source!==window.parent||e.origin!==location.origin)return;if(e.data?.type==="choice:goto")go(Number(e.data.index));if(e.data?.type==="presentation:fit"){zoom=1;updateFit()}});
 book.addEventListener("click",e=>{const hit=e.target.closest(".noteHotspot"),fig=e.target.closest("figure");if(!fig)return;if(hit){const code=(hit.title||hit.getAttribute("aria-label")||"").match(/제품코드\s+([0-9A-Z]+)/i);requestContext={page:Number(fig.dataset.page),code:code?code[1]:""};}else requestContext={page:Number(fig.dataset.page),code:""};},true);
 $("choiceRequest").onclick=()=>{if(!data)return;const visible=shown().map(x=>x+1);const context=requestContext&&visible.includes(requestContext.page)?requestContext:null;const selected=context?context.page:(searchFocus?position+1:null);const pageText="Vol.76 · 원본 "+(selected?selected:visible.join("~"))+"쪽";const u=new URL("https://docs.google.com/forms/d/e/1FAIpQLSdV8R1J_vIm3PhEH3Ujt5y5h1xMIwbUc_H_5o0G1eZlL6o2pA/viewform");u.searchParams.set("usp","pp_url");u.searchParams.set("entry.1608161159",pageText);if(context&&context.code)u.searchParams.set("entry.620988619",context.code);window.open(u.toString(),"_blank","noopener,noreferrer");};
+
+// Search the full catalog text, not just the visible spread or handwritten notes.
+let catalogIndex=null,catalogMatches=[],catalogCursor=-1,activeQuery="",catalogIndexPromise=null;
+const normalizeSearch=v=>String(v||"").normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"");
+function getCatalogIndex(){
+ if(catalogIndex)return Promise.resolve(catalogIndex);
+ if(!catalogIndexPromise)catalogIndexPromise=fetch("search-index.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(j=>{
+  const d=j.decks.find(d=>d.id==="choice"); if(!d||!Array.isArray(d.slides))throw Error("catalog search index");
+  catalogIndex=d.slides.filter(s=>Number.isInteger(s.n)&&s.n>0).map(s=>({...s,haystack:normalizeSearch(s.title+" "+s.text)}));return catalogIndex;
+ }).catch(e=>{catalogIndexPromise=null;throw e});
+ return catalogIndexPromise;
+}
+function updateCatalogControls(){
+ $("catalogPrev").disabled=catalogCursor<=0;
+ $("catalogNext").disabled=catalogCursor<0||catalogCursor>=catalogMatches.length-1;
+ $("catalogResults").hidden=catalogMatches.length===0;
+ if(catalogMatches.length){
+  $("catalogResults").value=String(catalogCursor);
+  $("catalogCount").textContent=(catalogCursor+1)+" / "+catalogMatches.length+"개 결과";
+ }
+}
+function jumpCatalog(i){
+ if(!catalogMatches.length)return;
+ catalogCursor=Math.max(0,Math.min(catalogMatches.length-1,i));
+ go(catalogMatches[catalogCursor].n-1,true);
+ updateCatalogControls();
+}
+function clearCatalog(){
+ activeQuery="";catalogMatches=[];catalogCursor=-1;$("catalogQuery").value="";$("catalogResults").replaceChildren();$("catalogCount").textContent="전체 카탈로그";updateCatalogControls();
+}
+async function findCatalog(){
+ const raw=$("catalogQuery").value.trim(),q=normalizeSearch(raw);
+ if(!q){clearCatalog();return}
+ const queryToken=raw;activeQuery=queryToken;$("catalogCount").textContent="검색 중…";
+ try{
+  const index=await getCatalogIndex();if(activeQuery!==queryToken)return;
+  const tokens=raw.split(/\s+/).map(normalizeSearch).filter(Boolean);
+  catalogMatches=index.filter(s=>s.haystack.includes(q)||tokens.length>1&&tokens.every(t=>s.haystack.includes(t)));
+  if(data)catalogMatches=catalogMatches.filter(s=>s.n<=data.slides.length);
+  catalogMatches.sort((a,b)=>a.n-b.n);
+  $("catalogResults").replaceChildren();catalogCursor=-1;
+  if(!catalogMatches.length){$("catalogCount").textContent="검색 결과 없음";updateCatalogControls();return}
+  for(const [i,s] of catalogMatches.entries()){
+   const option=document.createElement("option");option.value=String(i);
+   const lines=String(s.text||"").split(/\n/).map(t=>t.trim()).filter(Boolean);
+   const snippet=lines.find(t=>normalizeSearch(t).includes(q))||lines.find(t=>tokens.some(k=>normalizeSearch(t).includes(k)))||s.title;
+   option.textContent=s.n+"쪽 · "+String(snippet||raw).slice(0,70);$("catalogResults").append(option);
+  }
+  // Start at the strongest product-text match, while keeping results in page order.
+  let best=0,bestScore=-1;
+  for(const [i,s] of catalogMatches.entries()){
+   const hits=s.haystack.split(q).length-1;const score=hits+(normalizeSearch(s.title).includes(q)?2:0);
+   if(score>bestScore){bestScore=score;best=i}
+  }
+  jumpCatalog(best);
+ }catch(e){if(activeQuery===queryToken){catalogMatches=[];catalogCursor=-1;$("catalogResults").replaceChildren();$("catalogCount").textContent="검색 불러오기 실패 · 재시도";updateCatalogControls()}console.error(e)}
+}
+$("catalogSearch").addEventListener("submit",e=>{e.preventDefault();findCatalog()});
+$("catalogPrev").onclick=()=>jumpCatalog(catalogCursor-1);
+$("catalogNext").onclick=()=>jumpCatalog(catalogCursor+1);
+$("catalogClear").onclick=clearCatalog;
+$("catalogResults").onchange=()=>jumpCatalog(Number($("catalogResults").value));
+$("catalogQuery").addEventListener("search",()=>{if(!$("catalogQuery").value)clearCatalog()});
+
 window.addEventListener("resize",updateFit);
 fetch("products/choice.html").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.text()}).then(s=>{let a=s.indexOf("const DATA="),b=s.indexOf(";\nconst images=",a);if(a<0||b<0)throw Error("catalog format");data=JSON.parse(s.slice(a+11,b));if(!Array.isArray(data.slides)||!Array.isArray(data.images))throw Error("catalog data");$("jump").max=data.slides.length;$("status").hidden=true;go(pending,pending!==0)}).catch(e=>{$("status").textContent="카탈로그 로딩 실패. 새로고침하거나 기존 보기를 선택해 주세요.";console.error(e)});
 </script><div id="notesLayer" hidden role="dialog" aria-modal="true" aria-labelledby="noteHeading"><section class="notesPanel"><div class="notesBar"><strong id="noteHeading">원본 필기</strong><span id="noteCount"></span><button id="notesClose" aria-label="필기 팝업 닫기">닫기 ×</button></div><div class="notesAlert">Vol.72 개인 학습 필기 원본 (공식 제품 안내와 별도)</div><div class="notesControl"><input id="notesQuery" placeholder="필기 주제·제품코드 검색" aria-label="전체 필기 검색"><button id="notesBack" hidden>목록</button><button id="notesPrev" hidden>◀ 앞 필기</button><button id="notesNext" hidden>다음 필기 ▶</button><button id="notesZoomMinus" hidden>−</button><button id="notesZoomReset" hidden>100%</button><button id="notesZoomPlus" hidden>＋</button></div><div id="notesList"></div><div id="noteDetail" hidden><h2 id="noteTitle"></h2><div id="noteOrigin"></div><div id="noteMatch"></div><div id="noteText"></div><div id="noteVisual" aria-label="확대 가능한 원본 필기 펼침면"></div></div></section></div><script src="choice-notes-ui.js?v=inline4"></script></body></html>
