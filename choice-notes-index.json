@@ -1782,8 +1782,36 @@
         157
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "✓",
+          "status": "원본 체크표시 육안 확인",
+          "kind": "check",
+          "count": 1,
+          "pages": [
+            156
+          ]
+        },
+        {
+          "text": "✓",
+          "status": "원본 체크표시 육안 확인",
+          "kind": "check",
+          "count": 1,
+          "pages": [
+            157
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          156,
+          157
+        ],
+        "text_band": "top",
+        "source_placement": "원본 표시 위치에 대응하는 현행 카탈로그 페이지"
+      }
     },
     {
       "id": "v72-s090",
@@ -1810,8 +1838,26 @@
         164
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "✓　✓",
+          "status": "원본 체크표시 육안 확인",
+          "kind": "check",
+          "count": 2,
+          "pages": [
+            164
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          164
+        ],
+        "text_band": "top",
+        "source_placement": "원본 표시 위치에 대응하는 현행 카탈로그 페이지"
+      }
     },
     {
       "id": "v72-s092",
@@ -1846,8 +1892,26 @@
         168
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "✓",
+          "status": "원본 체크표시 육안 확인",
+          "kind": "check",
+          "count": 1,
+          "pages": [
+            168
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          168
+        ],
+        "text_band": "top",
+        "source_placement": "원본 표시 위치에 대응하는 현행 카탈로그 페이지"
+      }
     },
     {
       "id": "v72-s093",
@@ -1871,8 +1935,26 @@
         169
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "✓",
+          "status": "원본 체크표시 육안 확인",
+          "kind": "check",
+          "count": 1,
+          "pages": [
+            169
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          169
+        ],
+        "text_band": "top",
+        "source_placement": "원본 표시 위치에 대응하는 현행 카탈로그 페이지"
+      }
     },
     {
       "id": "v72-s094",
@@ -1901,8 +1983,26 @@
         173
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "✓",
+          "status": "원본 체크표시 육안 확인",
+          "kind": "check",
+          "count": 1,
+          "pages": [
+            171
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          171
+        ],
+        "text_band": "top",
+        "source_placement": "원본 표시 위치에 대응하는 현행 카탈로그 페이지"
+      }
     },
     {
       "id": "v72-s095",
@@ -1929,8 +2029,26 @@
         174
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "✓",
+          "status": "원본 체크표시 육안 확인",
+          "kind": "check",
+          "count": 1,
+          "pages": [
+            173
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          173
+        ],
+        "text_band": "top",
+        "source_placement": "원본 표시 위치에 대응하는 현행 카탈로그 페이지"
+      }
     },
     {
       "id": "v72-s097",
@@ -1952,8 +2070,26 @@
         177
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "✓",
+          "status": "원본 체크표시 육안 확인",
+          "kind": "check",
+          "count": 1,
+          "pages": [
+            177
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          177
+        ],
+        "text_band": "top",
+        "source_placement": "원본 표시 위치에 대응하는 현행 카탈로그 페이지"
+      }
     },
     {
       "id": "v72-s098",
@@ -1984,8 +2120,24 @@
         179
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "충분히 사용해주기",
+          "status": "원문 육안 판독 (일부)",
+          "pages": [
+            178
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          178
+        ],
+        "text_band": "top",
+        "source_placement": "원본 표시 위치에 대응하는 현행 카탈로그 페이지"
+      }
     },
     {
       "id": "v72-s099",
@@ -2012,8 +2164,59 @@
         181
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "시카 (CICA)",
+          "status": "원문 육안 판독 (일부)",
+          "pages": [
+            180
+          ]
+        },
+        {
+          "text": "센텔라 아시아티카",
+          "status": "원문 육안 판독 (일부)",
+          "pages": [
+            180
+          ]
+        },
+        {
+          "text": "병풀 · 호랑이풀",
+          "status": "원문 육안 판독 (일부)",
+          "pages": [
+            180
+          ]
+        },
+        {
+          "text": "Anti Odor Technology",
+          "status": "원문 육안 판독 (일부)",
+          "pages": [
+            180
+          ]
+        },
+        {
+          "text": "냄새 분자 자체를 중화",
+          "status": "원문 육안 판독 (일부)",
+          "pages": [
+            180
+          ]
+        },
+        {
+          "text": "얼굴 · 온몸",
+          "status": "원문 육안 판독 (일부)",
+          "pages": [
+            180
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          180
+        ],
+        "text_band": "top",
+        "source_placement": "원본 표시 위치에 대응하는 현행 카탈로그 페이지"
+      }
     },
     {
       "id": "v72-s101",

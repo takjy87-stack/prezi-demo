@@ -7,7 +7,7 @@ let inlineOn=false,inlineFocus=null;
 function setInline(on,ids=null){inlineOn=on;$('notesSourceLabel').hidden=!on;inlineFocus=ids?.length?new Set(ids):null;book.classList.toggle('inline-ink',on);$('allNotes').setAttribute('aria-pressed',String(on));$('allNotes').textContent=on?'✎ 필기 ON':'✎ 필기 OFF';renderInline();}
 function sourceButton(n){let b=noteBtn('원본',e=>{e.stopPropagation();showNotes([n.id],n.label+' · 원본 필기',false)},'ink-source');return b}
 function noteBand(f,position){let band=elem('section','ink-band ink-'+position);band.setAttribute('aria-label',position==='top'?'상단 손글씨 필기':'하단 손글씨 필기');return band}
-function noteTextBlock(n,page){let block=elem('div','ink-block');for(const t of n.confirmed_text||[]){if(t.pages&&!t.pages.includes(page))continue;block.append(elem('p','ink-red',t.text))}block.append(sourceButton(n));return block}
+function noteTextBlock(n,page){let block=elem('div','ink-block');for(const t of n.confirmed_text||[]){if(t.pages&&!t.pages.includes(page))continue;const p=elem('p','ink-red',t.text);if(t.kind==='check'){p.style.color='#171717';p.style.fontFamily='ChoicePen, sans-serif';p.style.fontWeight='700';p.setAttribute('aria-label','원본 체크표시 '+(t.count||1)+'개')}block.append(p)}block.append(sourceButton(n));return block}
 function redrawBlock(n){let block=elem('div','ink-grid');let im=elem('img','ink-diagram');im.src='choice-note-barrel.svg?v=plain';im.alt='최소량의 법칙 도식';let txt=elem('div','ink-diagram-text','최소량의 법칙');txt.append(sourceButton(n));block.append(im,txt);return block}
 function renderInline(){
  let fs=[...book.querySelectorAll('figure')];for(const f of fs)f.querySelectorAll('.ink-band').forEach(x=>x.remove());
