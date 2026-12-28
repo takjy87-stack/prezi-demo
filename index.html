@@ -106,6 +106,15 @@ body.viewing{overflow:hidden}
 /* Current presentation search shares the same verified local index. */
 #viewerSearchSlot{position:relative;z-index:50;flex:none;padding:0 12px 7px;background:#101c24}
 #viewerSearchSlot:empty{display:none}
+#resultNavigator{display:flex;align-items:center;gap:6px;margin-top:5px;min-height:32px;color:#e3f4ea}
+#resultNavigator[hidden]{display:none!important}
+#resultNavigator button{border:1px solid #ffffff35;background:#203a40;color:#eaf5ef;border-radius:7px;padding:5px 9px;font:inherit;font-size:12px;white-space:nowrap;min-height:30px}
+#resultNavigator button:disabled{opacity:.35;cursor:not-allowed}
+#resultNavigator button:hover:not(:disabled){background:#3c5e60}
+#resultQueryLabel{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#c1dbd0}
+#resultCount{white-space:nowrap;font-variant-numeric:tabular-nums;font-size:13px;font-weight:700}
+@media(max-width:540px){#resultNavigator{gap:4px}#resultNavigator button{font-size:10px;padding:4px 6px}#resultQueryLabel{font-size:10px}#resultCount{font-size:11px}}
+
 #viewerSearchSlot .search-bar{padding:0;max-width:100%}
 #viewerSearchSlot .search-field{height:36px;padding:0 11px;border-radius:9px;gap:8px;box-shadow:none}
 #viewerSearchSlot #searchInput{font-size:14px}
@@ -175,6 +184,14 @@ body.viewing{overflow:hidden}
 <section id="viewer" hidden aria-label="현재 발표">
   <header class="viewerbar"><a id="back" href="#" class="back" aria-label="발표 라이브러리로 돌아가기">← 라이브러리</a><span id="viewerTitle"></span><button id="fitFrame" type="button" title="현재 슬라이드 전체 맞춤 (0)">화면 맞춤</button><button id="presentFullscreen" type="button" title="발표 화면 전체화면으로 보기">전체화면 ⛶</button><button id="openFile" type="button" title="이 발표를 별도 탭에서 엽니다">단독 열기 ↗</button></header>
   <div id="viewerSearchSlot"></div>
+  <div id="resultNavigator" hidden aria-label="검색 결과 이동" style="padding:0 12px 6px;background:#101c24;flex:none">
+    <span id="resultQueryLabel"></span>
+    <button type="button" id="resultPrev" aria-label="이전 검색 결과">◀ 이전 결과</button>
+    <span id="resultCount" aria-live="polite"></span>
+    <button type="button" id="resultNext" aria-label="다음 검색 결과">다음 결과 ▶</button>
+    <button type="button" id="resultList" aria-label="검색 결과 목록 다시 보기">목록</button>
+    <button type="button" id="resultEnd" aria-label="검색 결과 이동 종료">×</button>
+  </div>
   <iframe id="deckFrame" title="발표" allow="fullscreen; autoplay; encrypted-media; picture-in-picture" allowfullscreen tabindex="0"></iframe>
 </section>
 <!-- A new presentation is one more manifest item. All local decks should be self-contained. -->
@@ -280,7 +297,26 @@ if(location.protocol==='file:'){document.getElementById('modeLabel').textContent
  const panel=document.getElementById("searchResults");
  const box=document.getElementById("searchBox");
  const MAX=14;
- let INDEX=null,RECORDS=[],results=[],activeIdx=-1,loadFailed=false;
+ let INDEX=null,RECORDS=[],results=[],allResults=[],activeIdx=-1,loadFailed=false;
+ let navResults=[],navIndex=-1,navQuery="",showingNavList=false;
+ const navigatorBar=document.getElementById("resultNavigator"),navCount=document.getElementById("resultCount"),navLabel=document.getElementById("resultQueryLabel");
+ const navPrev=document.getElementById("resultPrev"),navNext=document.getElementById("resultNext"),navList=document.getElementById("resultList"),navEnd=document.getElementById("resultEnd");
+ function refreshNav(){
+  navigatorBar.hidden=!active||navIndex<0||!navResults.length;
+  navCount.textContent=navIndex<0?"":(navIndex+1)+" / "+navResults.length;
+  navLabel.textContent="검색: "+navQuery;
+  navPrev.disabled=navIndex<=0;navNext.disabled=navIndex>=navResults.length-1;
+ }
+ function finishNav(){navResults=[];navIndex=-1;navQuery="";showingNavList=false;closeAndClear();refreshNav();if(active)frame.focus({preventScroll:true});}
+ function stepNav(delta){const next=navIndex+delta;if(next<0||next>=navResults.length)return;navIndex=next;closeAndClear();refreshNav();navigateRecord(navResults[navIndex]);}
+ navPrev.addEventListener("click",()=>stepNav(-1));navNext.addEventListener("click",()=>stepNav(1));navEnd.addEventListener("click",finishNav);
+ navList.addEventListener("click",()=>{
+  if(!navResults.length)return;
+  showingNavList=true;input.value=navQuery;clearBtn.hidden=false;results=navResults;activeIdx=navIndex;
+  render(navQuery,norm(navQuery),navResults.length);
+  setActive(navIndex,true);
+ });
+
  const searchSection=document.getElementById("presentationSearch"),homeSlot=searchSection.parentElement,viewerSlot=document.getElementById("viewerSearchSlot");
  const searchScope=document.getElementById("searchScope");
  const homeLabel="발표·슬라이드 통합 검색",homePlaceholder=input.placeholder,homeHint=searchScope.textContent;
@@ -316,6 +352,7 @@ if(location.protocol==='file:'){document.getElementById('modeLabel').textContent
   }else{
    input.placeholder=homePlaceholder;input.setAttribute("aria-label",homeLabel);searchSection.setAttribute("aria-label","발표 통합 검색");searchScope.textContent=homeHint;
   }
+  refreshNav();
  }
  refreshSearchScope=syncScope;
  syncScope();
@@ -379,11 +416,12 @@ if(location.protocol==='file:'){document.getElementById('modeLabel').textContent
  }
 
  function hidePanel(){panel.hidden=true;input.setAttribute("aria-expanded","false");activeIdx=-1;}
- function closeAndClear(){input.value="";clearBtn.hidden=true;results=[];hidePanel();}
+ function closeAndClear(){input.value="";clearBtn.hidden=true;results=[];allResults=[];showingNavList=false;hidePanel();}
  function showMessage(msg){panel.innerHTML='<div class="sr-empty">'+esc(msg)+'</div>';panel.hidden=false;input.setAttribute("aria-expanded","true");}
 
  function runSearch(){
   syncScope();
+  showingNavList=false;
   const raw=input.value||"";
   clearBtn.hidden=!raw.length;
   const qn=norm(raw);
@@ -404,14 +442,15 @@ if(location.protocol==='file:'){document.getElementById('modeLabel').textContent
   }
   scored.sort((a,b)=>b.sc-a.sc||a.rec.di-b.rec.di||((a.rec.slide?a.rec.slide.n:0)-(b.rec.slide?b.rec.slide.n:0)));
   const total=scored.length;
-  results=scored.slice(0,scopeId?50:MAX).map(x=>x.rec);
+  allResults=scored.map(x=>x.rec);
+  results=allResults.slice(0,scopeId?50:MAX);
   activeIdx=results.length?0:-1;
   render(raw,qn,total);
  }
 
  function render(raw,qn,total){
   if(!results.length){panel.innerHTML='<div class="sr-empty">검색 결과가 없습니다</div>';panel.hidden=false;input.setAttribute("aria-expanded","true");input.removeAttribute("aria-activedescendant");return;}
-  let html='<div class="search-meta"><span>검색 결과 <strong>'+total+'</strong>건'+(total>(scopeId?50:MAX)?' · 상위 '+(scopeId?50:MAX)+'건 표시':'')+'</span><span>검색어는 저장·전송하지 않습니다</span></div>';
+  let html='<div class="search-meta"><span>검색 결과 <strong>'+total+'</strong>건'+(total>results.length?' · 상위 '+results.length+'건 표시':'')+'</span><span>검색어는 저장·전송하지 않습니다</span></div>';
   results.forEach((rec,i)=>{
    const d=INDEX.decks[rec.di];
    let badge="발표 열기",badgeCls=" open";
@@ -448,9 +487,15 @@ if(location.protocol==='file:'){document.getElementById('modeLabel').textContent
 
  function openResult(rec){
   if(!rec)return;
+  const selectedQuery=input.value||navQuery;
+  if(!showingNavList){navResults=allResults.length?allResults.slice():results.slice();navQuery=selectedQuery;}
+  navIndex=navResults.indexOf(rec);
+  if(navIndex<0){navResults=[rec];navIndex=0;}
+  closeAndClear();refreshNav();navigateRecord(rec);
+ }
+ function navigateRecord(rec){
   const d=INDEX.decks[rec.di];
   const current=visibleDeck();
-  closeAndClear();results=[];
   if(current?.d?.id===d.id&&current.target!==frame&&rec.key!==null&&rec.key!==undefined){
    applyDeckJump(d,rec.key,current.target);current.target.focus({preventScroll:true});return;
   }
@@ -466,7 +511,7 @@ if(location.protocol==='file:'){document.getElementById('modeLabel').textContent
  }
 
  input.addEventListener("input",runSearch);
- input.addEventListener("focus",()=>{syncScope();if(input.value.trim())runSearch();});
+ input.addEventListener("focus",()=>{syncScope();if(input.value.trim()&&!showingNavList)runSearch();});
  clearBtn.addEventListener("click",()=>{closeAndClear();input.focus();});
  input.addEventListener("keydown",e=>{
   if(e.key==="Enter"){
