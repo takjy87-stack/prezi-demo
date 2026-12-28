@@ -1558,8 +1558,26 @@
         114
       ],
       "chunk": "choice-notes-beauty.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "일부 표시 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "✓",
+          "status": "원본 체크표시 육안 확인",
+          "kind": "check",
+          "count": 1,
+          "pages": [
+            114
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          114
+        ],
+        "text_band": "top",
+        "source_placement": "스킨 뉴트리션 비타민 C + 히알루론산 트리플 액션 125517K, 기존 광고 체크 표시"
+      }
     },
     {
       "id": "v72-s068",
@@ -1581,8 +1599,26 @@
         129
       ],
       "chunk": "choice-notes-beauty.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "✓",
+          "status": "원본 체크표시 육안 확인",
+          "kind": "check",
+          "count": 1,
+          "pages": [
+            129
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          129
+        ],
+        "text_band": "top",
+        "source_placement": "프로틴 아키텍처 크림 314494K"
+      }
     },
     {
       "id": "v72-s069",
@@ -1607,8 +1643,26 @@
         131
       ],
       "chunk": "choice-notes-beauty.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "✓　✓",
+          "status": "원본 체크표시 육안 확인",
+          "kind": "check",
+          "count": 2,
+          "pages": [
+            130
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          130
+        ],
+        "text_band": "top",
+        "source_placement": "비타민 크림 미스트 312739K 및 히알루론산 플러스 엑소좀 딥 샷 321013K 현행 동일 쪽"
+      }
     },
     {
       "id": "v72-s070",
@@ -1631,8 +1685,26 @@
         133
       ],
       "chunk": "choice-notes-beauty.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "✓",
+          "status": "원본 체크표시 육안 확인",
+          "kind": "check",
+          "count": 1,
+          "pages": [
+            133
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          133
+        ],
+        "text_band": "top",
+        "source_placement": "롱제비티 아이·리치 크림 127573J/127571J 공통 광고"
+      }
     },
     {
       "id": "v72-s072",
@@ -1660,8 +1732,36 @@
         135
       ],
       "chunk": "choice-notes-beauty.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "✓",
+          "status": "원본 체크표시 육안 확인",
+          "kind": "check",
+          "count": 1,
+          "pages": [
+            134
+          ]
+        },
+        {
+          "text": "✓",
+          "status": "원본 체크표시 육안 확인",
+          "kind": "check",
+          "count": 1,
+          "pages": [
+            135
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          134,
+          135
+        ],
+        "text_band": "top",
+        "source_placement": "인텐시브 스킨케어 / 시그니처 셀렉트 마스크 각 구역"
+      }
     },
     {
       "id": "v72-s073",
@@ -1684,8 +1784,26 @@
         138
       ],
       "chunk": "choice-notes-beauty.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "✓",
+          "status": "원본 체크표시 육안 확인",
+          "kind": "check",
+          "count": 1,
+          "pages": [
+            138
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          138
+        ],
+        "text_band": "top",
+        "source_placement": "랩스 일루미네이팅 시스템 126219V, 126220V"
+      }
     },
     {
       "id": "v72-s076",
@@ -1711,8 +1829,26 @@
         143
       ],
       "chunk": "choice-notes-beauty.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "✓　✓　✓　✓",
+          "status": "원본 체크표시 육안 확인",
+          "kind": "check",
+          "count": 4,
+          "pages": [
+            143
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          143
+        ],
+        "text_band": "top",
+        "source_placement": "스튜디오 엔자임 파우더·프레셔스 토너·하이드레디 셀 앰플·엑토힐 시카 밤"
+      }
     },
     {
       "id": "v72-s077",
@@ -1754,8 +1890,26 @@
         146
       ],
       "chunk": "choice-notes-beauty.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "일부 표시 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "✓　✓",
+          "status": "원본 체크표시 육안 확인",
+          "kind": "check",
+          "count": 2,
+          "pages": [
+            146
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          146
+        ],
+        "text_band": "top",
+        "source_placement": "멀티 디펜스 UV 프로텍트 124822J, 톤업 글로우 크림 311434K; 기존 원형 표시 원본 보존"
+      }
     },
     {
       "id": "v72-s086",
