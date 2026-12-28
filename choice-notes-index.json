@@ -16,13 +16,29 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-intro.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
+      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인",
       "topic_pages": [
         1
       ],
       "topic_match": "표지",
-      "topic_match_status": "section"
+      "topic_match_status": "section",
+      "confirmed_text": [
+        {
+          "text": "1년에 4번, 분기 1회",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          1
+        ],
+        "text_band": "top",
+        "source_placement": "원본 표시와 현행 동일 제품 또는 동일 주제 확인"
+      }
     },
     {
       "id": "v72-s002",
@@ -174,14 +190,30 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-intro.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
+      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인",
       "topic_pages": [
         12,
         13
       ],
       "topic_match": "ABOUT AMWAY",
-      "topic_match_status": "section"
+      "topic_match_status": "section",
+      "confirmed_text": [
+        {
+          "text": "미시간",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            12
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          12
+        ],
+        "text_band": "top",
+        "source_placement": "원본 표시와 현행 동일 제품 또는 동일 주제 확인"
+      }
     },
     {
       "id": "v72-s008",
@@ -517,13 +549,29 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-intro.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
+      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인",
       "topic_pages": [
         45
       ],
       "topic_match": "뉴트리 파이토 푸로틴 하이드라 액티브; 옛 것모닝 광고 별도 보존",
-      "topic_match_status": "section_partial"
+      "topic_match_status": "section_partial",
+      "confirmed_text": [
+        {
+          "text": "작게 쪼갬.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            45
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          45
+        ],
+        "text_band": "top",
+        "source_placement": "원본 표시와 현행 동일 제품 또는 동일 주제 확인"
+      }
     },
     {
       "id": "v72-s018",
@@ -541,14 +589,30 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-nutrition-a.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
+      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인",
       "topic_pages": [
         28,
         29
       ],
       "topic_match": "마이웰니스 랩",
-      "topic_match_status": "section"
+      "topic_match_status": "section",
+      "confirmed_text": [
+        {
+          "text": "AI",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            29
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          29
+        ],
+        "text_band": "top",
+        "source_placement": "원본 표시와 현행 동일 제품 또는 동일 주제 확인"
+      }
     },
     {
       "id": "v72-s019",
@@ -1749,8 +1813,26 @@
         112
       ],
       "chunk": "choice-notes-beauty.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "일부 표시 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "✓　✓",
+          "status": "원본 체크표시 육안 확인",
+          "pages": [
+            112
+          ],
+          "kind": "red_check",
+          "count": 2
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          112
+        ],
+        "text_band": "top",
+        "source_placement": "원본 표시와 현행 동일 제품 또는 동일 주제 확인"
+      }
     },
     {
       "id": "v72-s061",
@@ -2705,8 +2787,24 @@
         189
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "밀봉",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            189
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          189
+        ],
+        "text_band": "top",
+        "source_placement": "원본 표시와 현행 동일 제품 또는 동일 주제 확인"
+      }
     },
     {
       "id": "v72-s104",
