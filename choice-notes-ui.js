@@ -9,28 +9,44 @@ function sourceButton(n){let b=noteBtn('원본',e=>{e.stopPropagation();showNote
 function noteBand(f,position){let band=elem('section','ink-band ink-'+position);band.setAttribute('aria-label',position==='top'?'상단 손글씨 필기':'하단 손글씨 필기');return band}
 function noteTextBlock(n,page){let block=elem('div','ink-block');for(const t of n.confirmed_text||[]){if(t.pages&&!t.pages.includes(page))continue;const p=elem('p','ink-red',t.text);if(t.kind==='check'){p.style.color='#171717';p.style.fontFamily='ChoicePen, sans-serif';p.style.fontWeight='700';p.setAttribute('aria-label','원본 체크표시 '+(t.count||1)+'개')}block.append(p)}block.append(sourceButton(n));return block}
 function redrawBlock(n){let block=elem('div','ink-grid');let im=elem('img','ink-diagram');im.src='choice-note-barrel.svg?v=plain';im.alt='최소량의 법칙 도식';let txt=elem('div','ink-diagram-text','최소량의 법칙');txt.append(sourceButton(n));block.append(im,txt);return block}
+const NS='http://www.w3.org/2000/svg';
+const svgEl=(tag,attrs={})=>{let e=document.createElementNS(NS,tag);for(let[k,v] of Object.entries(attrs))e.setAttribute(k,String(v));return e};
+function overlayFor(n,p){return (n.spatial_marks||[]).filter(t=>t.page===p)}
+function syncPageOverlays(){for(const f of book.querySelectorAll('figure')){const im=f.querySelector(':scope > img'),ov=f.querySelector(':scope > .page-ink-overlay');if(!im||!ov)continue;ov.style.top=im.offsetTop+'px';ov.style.left=im.offsetLeft+'px';ov.style.width=im.offsetWidth+'px';ov.style.height=im.offsetHeight+'px'}}
+function addSpatialLayer(f,marks){if(!marks.length)return;const svg=svgEl('svg',{class:'page-ink-overlay',viewBox:'0 0 1000 1278.2','aria-label':'원본 필기 위치에 옮긴 강조 표시',role:'img'});const title=svgEl('title');title.textContent=marks.map(t=>t.text).filter(Boolean).join(' · ');svg.append(title);
+ for(const m of marks){const x=m.x*10,y=m.y*12.782,w=m.w*10,h=m.h*12.782;const hue=m.color==='black'?'#171717':m.color==='blue'?'#2456a0':'#ac2026';let e;
+ if(m.kind==='highlight')e=svgEl('rect',{x,y,width:w,height:h,rx:Math.min(h/2,7),fill:'#ffc247',opacity:.29});
+ else if(m.kind==='circle')e=svgEl('ellipse',{cx:x+w/2,cy:y+h/2,rx:w/2,ry:h/2,fill:'none',stroke:hue,'stroke-width':3.4});
+ else if(m.kind==='underline')e=svgEl('path',{d:`M${x} ${y+h/2} Q${x+w*.5} ${y+h*.67} ${x+w} ${y+h/2}`,fill:'none',stroke:hue,'stroke-width':3.6,'stroke-linecap':'round'});
+ else if(m.kind==='arrow')e=svgEl('path',{d:`M${x} ${y} L${x+w} ${y+h} m-10 -2 l10 2 -4 -10`,fill:'none',stroke:hue,'stroke-width':3.8,'stroke-linecap':'round','stroke-linejoin':'round'});
+ else if(m.kind==='check')e=svgEl('path',{d:`M${x} ${y+h*.52} l${w*.33} ${h*.42} l${w*.67} -${h*.88}`,fill:'none',stroke:hue,'stroke-width':4.5,'stroke-linecap':'round','stroke-linejoin':'round'});
+ else if(m.kind==='text'){const fs=Math.max(13,Math.min(29,h*.72,w/Math.max(1,(m.text||'').length)*1.8));e=svgEl('text',{x,y:y+h*.84,fill:hue,'font-family':'ChoicePen, Nanum Pen Script, sans-serif','font-size':fs,'font-weight':500});e.textContent=m.text;}
+ if(e){const t=svgEl('title');t.textContent=m.text||m.kind;e.append(t);svg.append(e);}}
+ f.append(svg);requestAnimationFrame(syncPageOverlays);}
+window.addEventListener('resize',()=>requestAnimationFrame(syncPageOverlays));
+
 function renderInline(){
- let fs=[...book.querySelectorAll('figure')];for(const f of fs)f.querySelectorAll('.ink-band').forEach(x=>x.remove());
+ let fs=[...book.querySelectorAll('figure')];for(const f of fs)f.querySelectorAll('.ink-band,.page-ink-overlay').forEach(x=>x.remove());
  if(!inlineOn||!meta){book.dataset.hasInk='false';window.dispatchEvent(new Event('resize'));return;}
- let anyTop=false,anyBottom=false;
- for(const f of fs){let page=Number(f.dataset.page),ids=pageNotes(page),top=noteBand(f,'top'),bottom=noteBand(f,'bottom');
+ let anyTop=false,anyBottom=false,anySpatial=false;
+ for(const f of fs){let page=Number(f.dataset.page),ids=pageNotes(page),top=noteBand(f,'top'),bottom=noteBand(f,'bottom'),marks=[];
   // Original spatial layout is carried only where a human-verified placement exists.
-  const mapped=[...notesById.values()].filter(n=>n.inline_layout?.redraw_page===page||n.inline_layout?.text_pages?.includes(page));ids=unique([...ids,...mapped.map(n=>n.id)]);
-  for(const id of ids){let n=notesById.get(id);if(!n)continue;let l=n.inline_layout;
+  const mapped=[...notesById.values()].filter(n=>n.inline_layout?.redraw_page===page||n.inline_layout?.text_pages?.includes(page)||n.spatial_marks?.some(m=>m.page===page));ids=unique([...ids,...mapped.map(n=>n.id)]);
+  for(const id of ids){let n=notesById.get(id);if(!n)continue;let l=n.inline_layout;marks.push(...overlayFor(n,page));
    let isText=(n.confirmed_text?.length||0)>0&&(!l?.text_pages||l.text_pages.includes(page));
    let isRedraw=!!n.redraw&&(l?.redraw_page===page||(!l?.redraw_page&&ids.includes(n.id)));
    if(isText){let b=noteTextBlock(n,page);(l?.text_band==='bottom'?bottom:top).append(b)}
    if(isRedraw){(l?.redraw_band==='top'?top:bottom).append(redrawBlock(n))}
-   if(!isText&&!isRedraw&&pageNotes(page).includes(id)){const pending=elem('div','ink-pending');pending.append(sourceButton(n));bottom.append(pending)}
+   if(!isText&&!isRedraw&&(pageNotes(page).includes(id)||overlayFor(n,page).length)){const pending=elem('div','ink-pending');pending.append(sourceButton(n));bottom.append(pending)}
    if(inlineFocus?.has(id)){if(isText)top.classList.add('is-focus');if(isRedraw)bottom.classList.add('is-focus')}
   }
   anyTop=anyTop||top.childElementCount>0;anyBottom=anyBottom||bottom.childElementCount>0;
-  f.prepend(top);f.append(bottom);
+  f.prepend(top);f.append(bottom);if(marks.length){addSpatialLayer(f,marks);anySpatial=true;}
  }
  for(const f of fs){let t=f.querySelector('.ink-top'),b=f.querySelector('.ink-bottom');if(t)t.hidden=!anyTop;if(b)b.hidden=!anyBottom}
- book.dataset.hasInk=String(anyTop||anyBottom);window.dispatchEvent(new Event('resize'));
+ book.dataset.hasInk=String(anyTop||anyBottom||anySpatial);window.dispatchEvent(new Event('resize'));
  // Align the printed sheets at the same height while keeping annotation margins.
- requestAnimationFrame(()=>{for(const pos of ['top','bottom']){let bands=fs.map(f=>f.querySelector('.ink-'+pos)).filter(b=>b&&!b.hidden);for(let b of bands)b.style.minHeight="0px";let h=Math.max(0,...bands.map(b=>b.offsetHeight));for(let b of bands)b.style.minHeight=h+'px'}window.dispatchEvent(new Event("resize"));});
+ requestAnimationFrame(()=>{for(const pos of ['top','bottom']){let bands=fs.map(f=>f.querySelector('.ink-'+pos)).filter(b=>b&&!b.hidden);for(let b of bands)b.style.minHeight="0px";let h=Math.max(0,...bands.map(b=>b.offsetHeight));for(let b of bands)b.style.minHeight=h+'px'}window.dispatchEvent(new Event("resize"));syncPageOverlays();});
 }
 function badge(f,h,index){let b=noteBtn('✎',e=>{e.stopPropagation();setInline(true,h.notes)},'noteHotspot');b.title='제품코드 '+h.code+' 필기 표시';b.setAttribute('aria-label',b.title);b.style.left=Math.min(94,Math.max(0,h.box[0]-3))+'%';b.style.top=Math.max(0,h.box[1]-3.6)+'%';f.append(b)}
 function bindPages(){if(!meta)return;for(let f of book.querySelectorAll('figure')){if(f.dataset.notesBound)continue;f.dataset.notesBound='yes';const p=Number(f.dataset.page),hs=meta.page_hotspots[p]||[],ns=pageNotes(p);if(!ns.length)continue;let b=noteBtn('✎ 필기 '+ns.length,e=>{e.stopPropagation();setInline(true,ns)},'pageNotes');b.setAttribute('aria-label',p+'쪽 필기 '+ns.length+'개 표시');f.append(b);hs.forEach((h,i)=>badge(f,h,i));const im=f.querySelector('img');im.addEventListener('click',e=>{if(inlineOn)return;let r=im.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*100,y=(e.clientY-r.top)/r.height*100;let targets=hs.filter(h=>{const q=h.box,cx=(q[0]+q[2])/2,cy=(q[1]+q[3])/2;return Math.abs(x-cx)<12&&y<cy+5&&y>cy-21});if(targets.length){e.stopPropagation();setInline(true,unique(targets.slice(0,2).flatMap(h=>h.notes)))}})}renderInline()}

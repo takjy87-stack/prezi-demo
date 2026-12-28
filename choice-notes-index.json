@@ -16,7 +16,7 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-intro.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인",
       "topic_pages": [
         1
@@ -37,7 +37,7 @@
           1
         ],
         "text_band": "top",
-        "source_placement": "원본 표시와 현행 동일 제품 또는 동일 주제 확인"
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
       }
     },
     {
@@ -55,7 +55,7 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-intro.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
+      "transcription_status": "원본 전체 보존 · 현행 매칭 또는 판독 확인 필요",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인",
       "topic_pages": [
         2,
@@ -80,14 +80,37 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-intro.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인",
       "topic_pages": [
         4,
         5
       ],
       "topic_match": "목차: 홈리빙·원포원·선물",
-      "topic_match_status": "section"
+      "topic_match_status": "section",
+      "confirmed_text": [
+        {
+          "text": "중소기업. 영세. 판로 열기.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "text": "삼성, LG.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          4
+        ],
+        "text_band": "top",
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      }
     },
     {
       "id": "v72-s005",
@@ -109,7 +132,7 @@
         217
       ],
       "chunk": "choice-notes-intro.js",
-      "transcription_status": "일부 원문 육안 판독 · 추가 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "topic_pages": [
         5,
@@ -125,14 +148,329 @@
           "pages": [
             5
           ]
+        },
+        {
+          "text": "성분, 안전, 성능 모두 좋아야 받을 수 있음",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            9
+          ]
+        },
+        {
+          "text": "이거!!",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            9
+          ]
         }
       ],
       "inline_layout": {
         "text_pages": [
-          5
+          5,
+          9
         ],
-        "text_band": "top"
-      }
+        "text_band": "top",
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 8,
+          "kind": "check",
+          "x": 7.67,
+          "y": 18.41,
+          "w": 1.95,
+          "h": 2.06,
+          "color": "red"
+        },
+        {
+          "page": 8,
+          "kind": "check",
+          "x": 7.29,
+          "y": 25.41,
+          "w": 1.73,
+          "h": 2.06,
+          "color": "orange"
+        },
+        {
+          "page": 8,
+          "kind": "highlight",
+          "x": 32.56,
+          "y": 26.29,
+          "w": 10.68,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 8,
+          "kind": "highlight",
+          "x": 20.08,
+          "y": 27.71,
+          "w": 23.23,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 8,
+          "kind": "highlight",
+          "x": 20.23,
+          "y": 29.24,
+          "w": 15.71,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 8,
+          "kind": "highlight",
+          "x": 20.15,
+          "y": 33.88,
+          "w": 25.34,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 8,
+          "kind": "highlight",
+          "x": 20.15,
+          "y": 35.47,
+          "w": 7.07,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 8,
+          "kind": "highlight",
+          "x": 20.3,
+          "y": 51.59,
+          "w": 22.78,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 8,
+          "kind": "highlight",
+          "x": 20.3,
+          "y": 53.12,
+          "w": 18.5,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 8,
+          "kind": "highlight",
+          "x": 62.78,
+          "y": 36.59,
+          "w": 22.56,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 8,
+          "kind": "highlight",
+          "x": 62.78,
+          "y": 38.12,
+          "w": 21.95,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 8,
+          "kind": "highlight",
+          "x": 62.71,
+          "y": 39.53,
+          "w": 25.26,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 8,
+          "kind": "highlight",
+          "x": 62.71,
+          "y": 41.06,
+          "w": 18.35,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 8,
+          "kind": "highlight",
+          "x": 62.63,
+          "y": 54.47,
+          "w": 25.79,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 8,
+          "kind": "highlight",
+          "x": 62.71,
+          "y": 55.94,
+          "w": 23.31,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 8,
+          "kind": "highlight",
+          "x": 62.71,
+          "y": 57.29,
+          "w": 24.96,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 8,
+          "kind": "highlight",
+          "x": 62.78,
+          "y": 58.82,
+          "w": 20.3,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 8,
+          "kind": "check",
+          "x": 49.02,
+          "y": 37.65,
+          "w": 2.03,
+          "h": 2.12,
+          "color": "red"
+        },
+        {
+          "page": 8,
+          "kind": "check",
+          "x": 49.4,
+          "y": 53.94,
+          "w": 2.03,
+          "h": 2.12,
+          "color": "red"
+        },
+        {
+          "page": 8,
+          "kind": "check",
+          "x": 54.96,
+          "y": 53.94,
+          "w": 2.03,
+          "h": 2.12,
+          "color": "red"
+        },
+        {
+          "page": 8,
+          "kind": "check",
+          "x": 7.89,
+          "y": 49.24,
+          "w": 2.03,
+          "h": 2.12,
+          "color": "red"
+        },
+        {
+          "page": 9,
+          "kind": "highlight",
+          "x": 23.61,
+          "y": 20.53,
+          "w": 25.26,
+          "h": 1.06,
+          "color": "orange"
+        },
+        {
+          "page": 9,
+          "kind": "highlight",
+          "x": 23.61,
+          "y": 21.94,
+          "w": 21.05,
+          "h": 1.06,
+          "color": "orange"
+        },
+        {
+          "page": 9,
+          "kind": "highlight",
+          "x": 23.61,
+          "y": 24.76,
+          "w": 24.06,
+          "h": 1.06,
+          "color": "orange"
+        },
+        {
+          "page": 9,
+          "kind": "highlight",
+          "x": 23.61,
+          "y": 26.18,
+          "w": 20.38,
+          "h": 1.06,
+          "color": "orange"
+        },
+        {
+          "page": 9,
+          "kind": "highlight",
+          "x": 23.61,
+          "y": 27.65,
+          "w": 17.67,
+          "h": 1.06,
+          "color": "orange"
+        },
+        {
+          "page": 9,
+          "kind": "highlight",
+          "x": 23.61,
+          "y": 29.06,
+          "w": 23.98,
+          "h": 1.06,
+          "color": "orange"
+        },
+        {
+          "page": 9,
+          "kind": "highlight",
+          "x": 23.61,
+          "y": 30.71,
+          "w": 8.27,
+          "h": 1.06,
+          "color": "orange"
+        },
+        {
+          "page": 9,
+          "kind": "highlight",
+          "x": 66.02,
+          "y": 54.41,
+          "w": 24.81,
+          "h": 1.06,
+          "color": "orange"
+        },
+        {
+          "page": 9,
+          "kind": "highlight",
+          "x": 66.02,
+          "y": 55.82,
+          "w": 24.89,
+          "h": 1.06,
+          "color": "orange"
+        },
+        {
+          "page": 9,
+          "kind": "highlight",
+          "x": 66.02,
+          "y": 57.35,
+          "w": 25.26,
+          "h": 1.06,
+          "color": "orange"
+        },
+        {
+          "page": 9,
+          "kind": "highlight",
+          "x": 66.02,
+          "y": 58.71,
+          "w": 22.48,
+          "h": 1.06,
+          "color": "orange"
+        },
+        {
+          "page": 9,
+          "kind": "check",
+          "x": 55.04,
+          "y": 55.0,
+          "w": 2.03,
+          "h": 2.12,
+          "color": "red"
+        }
+      ]
     },
     {
       "id": "v72-s006",
@@ -150,7 +488,7 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-intro.js",
-      "transcription_status": "일부 원문 육안 판독 · 추가 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인",
       "topic_pages": [
         10,
@@ -171,8 +509,29 @@
         "text_pages": [
           11
         ],
-        "text_band": "top"
-      }
+        "text_band": "top",
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 10,
+          "kind": "check",
+          "x": 29.92,
+          "y": 48.94,
+          "w": 3.83,
+          "h": 2.47,
+          "color": "red"
+        },
+        {
+          "page": 11,
+          "kind": "highlight",
+          "x": 66.02,
+          "y": 64.53,
+          "w": 10.9,
+          "h": 0.94,
+          "color": "orange"
+        }
+      ]
     },
     {
       "id": "v72-s007",
@@ -190,7 +549,7 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-intro.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인",
       "topic_pages": [
         12,
@@ -205,6 +564,13 @@
           "pages": [
             12
           ]
+        },
+        {
+          "text": "직접 생산",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            12
+          ]
         }
       ],
       "inline_layout": {
@@ -212,8 +578,37 @@
           12
         ],
         "text_band": "top",
-        "source_placement": "원본 표시와 현행 동일 제품 또는 동일 주제 확인"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 13,
+          "kind": "highlight",
+          "x": 11.5,
+          "y": 64.94,
+          "w": 13.31,
+          "h": 0.94,
+          "color": "orange"
+        },
+        {
+          "page": 13,
+          "kind": "highlight",
+          "x": 11.5,
+          "y": 71.41,
+          "w": 33.31,
+          "h": 0.94,
+          "color": "orange"
+        },
+        {
+          "page": 13,
+          "kind": "highlight",
+          "x": 11.5,
+          "y": 84.76,
+          "w": 12.41,
+          "h": 0.94,
+          "color": "orange"
+        }
+      ]
     },
     {
       "id": "v72-s008",
@@ -231,7 +626,7 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-intro.js",
-      "transcription_status": "일부 원문 육안 판독 · 추가 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인",
       "topic_pages": [
         14,
@@ -252,7 +647,8 @@
         "text_pages": [
           15
         ],
-        "text_band": "top"
+        "text_band": "top",
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
       }
     },
     {
@@ -271,7 +667,7 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-intro.js",
-      "transcription_status": "일부 원문 육안 판독 · 추가 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인",
       "topic_pages": [
         18,
@@ -300,13 +696,22 @@
           "pages": [
             19
           ]
+        },
+        {
+          "text": "비가 내리지 않는 지역!!",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            18
+          ]
         }
       ],
       "inline_layout": {
         "text_pages": [
+          18,
           19
         ],
-        "text_band": "top"
+        "text_band": "top",
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
       }
     },
     {
@@ -325,7 +730,7 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-intro.js",
-      "transcription_status": "일부 원문 육안 판독 · 추가 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인",
       "topic_pages": [
         20,
@@ -340,14 +745,113 @@
           "pages": [
             20
           ]
+        },
+        {
+          "text": "해충 제거",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            20
+          ]
+        },
+        {
+          "text": "YouTube (해충 제거)",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            20
+          ]
+        },
+        {
+          "text": "기술에 관한 특허.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            21
+          ]
         }
       ],
       "inline_layout": {
         "text_pages": [
-          20
+          20,
+          21
         ],
-        "text_band": "top"
-      }
+        "text_band": "top",
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 20,
+          "kind": "highlight",
+          "x": 8.27,
+          "y": 45.06,
+          "w": 24.51,
+          "h": 2.41,
+          "color": "orange"
+        },
+        {
+          "page": 20,
+          "kind": "highlight",
+          "x": 8.27,
+          "y": 59.59,
+          "w": 13.16,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 20,
+          "kind": "highlight",
+          "x": 8.27,
+          "y": 61.06,
+          "w": 6.24,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 20,
+          "kind": "highlight",
+          "x": 52.63,
+          "y": 64.88,
+          "w": 15.79,
+          "h": 1.06,
+          "color": "orange"
+        },
+        {
+          "page": 20,
+          "kind": "highlight",
+          "x": 74.59,
+          "y": 89.76,
+          "w": 13.76,
+          "h": 0.94,
+          "color": "orange"
+        },
+        {
+          "page": 21,
+          "kind": "circle",
+          "text": "과학",
+          "x": 11.13,
+          "y": 10.18,
+          "w": 5.41,
+          "h": 2.29,
+          "color": "red"
+        },
+        {
+          "page": 21,
+          "kind": "underline",
+          "text": "BLENDING",
+          "x": 33.98,
+          "y": 83.94,
+          "w": 8.5,
+          "h": 0.29,
+          "color": "red"
+        },
+        {
+          "page": 21,
+          "kind": "highlight",
+          "x": 33.98,
+          "y": 85.53,
+          "w": 11.35,
+          "h": 1.12,
+          "color": "orange"
+        }
+      ]
     },
     {
       "id": "v72-s012",
@@ -365,7 +869,7 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-intro.js",
-      "transcription_status": "일부 원문 육안 판독 · 추가 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인",
       "topic_pages": [
         22,
@@ -387,6 +891,27 @@
           "pages": [
             23
           ]
+        },
+        {
+          "text": "에키네시아",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            22
+          ]
+        },
+        {
+          "text": "연구용 농장.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            23
+          ]
+        },
+        {
+          "text": "한의학 + 중의학",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            23
+          ]
         }
       ],
       "inline_layout": {
@@ -394,8 +919,75 @@
           22,
           23
         ],
-        "text_band": "top"
-      }
+        "text_band": "top",
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 22,
+          "kind": "circle",
+          "text": "향기로운 허브의 고향",
+          "x": 56.99,
+          "y": 42.82,
+          "w": 19.4,
+          "h": 2.71,
+          "color": "red"
+        },
+        {
+          "page": 22,
+          "kind": "highlight",
+          "x": 8.27,
+          "y": 52.94,
+          "w": 33.83,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 22,
+          "kind": "highlight",
+          "x": 8.27,
+          "y": 54.76,
+          "w": 32.56,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 22,
+          "kind": "highlight",
+          "x": 54.51,
+          "y": 81.65,
+          "w": 20.83,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 22,
+          "kind": "highlight",
+          "x": 8.27,
+          "y": 85.53,
+          "w": 33.83,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 22,
+          "kind": "highlight",
+          "x": 8.27,
+          "y": 87.24,
+          "w": 33.83,
+          "h": 1.0,
+          "color": "orange"
+        },
+        {
+          "page": 22,
+          "kind": "highlight",
+          "x": 19.17,
+          "y": 90.65,
+          "w": 10.9,
+          "h": 1.0,
+          "color": "orange"
+        }
+      ]
     },
     {
       "id": "v72-s013",
@@ -413,7 +1005,7 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-intro.js",
-      "transcription_status": "일부 원문 육안 판독 · 추가 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인",
       "topic_pages": [
         24,
@@ -435,14 +1027,80 @@
           "pages": [
             24
           ]
+        },
+        {
+          "text": "밝혀진 것 10,000가지",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            24
+          ]
         }
       ],
       "inline_layout": {
         "text_pages": [
           24
         ],
-        "text_band": "top"
-      }
+        "text_band": "top",
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 24,
+          "kind": "underline",
+          "text": "파이토컬러",
+          "x": 44.51,
+          "y": 9.41,
+          "w": 19.17,
+          "h": 0.47,
+          "color": "red"
+        },
+        {
+          "page": 24,
+          "kind": "highlight",
+          "x": 8.2,
+          "y": 11.82,
+          "w": 69.77,
+          "h": 1.35,
+          "color": "orange"
+        },
+        {
+          "page": 24,
+          "kind": "highlight",
+          "x": 19.25,
+          "y": 14.12,
+          "w": 14.66,
+          "h": 1.41,
+          "color": "orange"
+        },
+        {
+          "page": 24,
+          "kind": "underline",
+          "text": "식물영양소",
+          "x": 56.77,
+          "y": 13.18,
+          "w": 7.89,
+          "h": 0.24,
+          "color": "red"
+        },
+        {
+          "page": 24,
+          "kind": "highlight",
+          "x": 31.95,
+          "y": 79.76,
+          "w": 32.93,
+          "h": 1.41,
+          "color": "orange"
+        },
+        {
+          "page": 24,
+          "kind": "highlight",
+          "x": 16.32,
+          "y": 84.06,
+          "w": 63.91,
+          "h": 1.18,
+          "color": "orange"
+        }
+      ]
     },
     {
       "id": "v72-s014",
@@ -460,7 +1118,7 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-intro.js",
-      "transcription_status": "일부 원문 육안 판독 · 추가 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인",
       "topic_pages": [
         30,
@@ -491,7 +1149,8 @@
           30,
           31
         ],
-        "text_band": "top"
+        "text_band": "top",
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
       }
     },
     {
@@ -510,7 +1169,7 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-intro.js",
-      "transcription_status": "일부 원문 육안 판독 · 추가 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인",
       "topic_pages": [
         27
@@ -524,14 +1183,86 @@
           "pages": [
             27
           ]
+        },
+        {
+          "text": "근육, 뼈, 호르몬의 재료.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            27
+          ]
+        },
+        {
+          "text": "+ 유산균 = Good.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            27
+          ]
         }
       ],
       "inline_layout": {
         "text_pages": [
           27
         ],
-        "text_band": "top"
-      }
+        "text_band": "top",
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 27,
+          "kind": "highlight",
+          "x": 11.58,
+          "y": 74.35,
+          "w": 31.95,
+          "h": 1.24,
+          "color": "orange"
+        },
+        {
+          "page": 27,
+          "kind": "highlight",
+          "x": 11.58,
+          "y": 76.35,
+          "w": 32.26,
+          "h": 1.24,
+          "color": "orange"
+        },
+        {
+          "page": 27,
+          "kind": "highlight",
+          "x": 11.58,
+          "y": 78.41,
+          "w": 32.03,
+          "h": 1.24,
+          "color": "orange"
+        },
+        {
+          "page": 27,
+          "kind": "highlight",
+          "x": 11.58,
+          "y": 80.47,
+          "w": 32.26,
+          "h": 1.24,
+          "color": "orange"
+        },
+        {
+          "page": 27,
+          "kind": "highlight",
+          "x": 11.58,
+          "y": 82.53,
+          "w": 7.07,
+          "h": 1.24,
+          "color": "orange"
+        },
+        {
+          "page": 27,
+          "kind": "highlight",
+          "text": "안바울",
+          "x": 15.19,
+          "y": 85.94,
+          "w": 4.81,
+          "h": 0.88,
+          "color": "orange"
+        }
+      ]
     },
     {
       "id": "v72-s017",
@@ -549,7 +1280,7 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-intro.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인",
       "topic_pages": [
         45
@@ -570,8 +1301,28 @@
           45
         ],
         "text_band": "top",
-        "source_placement": "원본 표시와 현행 동일 제품 또는 동일 주제 확인"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 45,
+          "kind": "highlight",
+          "text": "소화가 잘 되는 100% 순식물성 단백질",
+          "x": 11.5,
+          "y": 41.5,
+          "w": 26,
+          "h": 1.7
+        },
+        {
+          "page": 45,
+          "kind": "highlight",
+          "text": "피부 보습에 도움을 줄 수 있는 히알루론산 120 mg 함유",
+          "x": 11.5,
+          "y": 43.6,
+          "w": 36,
+          "h": 1.7
+        }
+      ]
     },
     {
       "id": "v72-s018",
@@ -589,7 +1340,7 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-nutrition-a.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인",
       "topic_pages": [
         28,
@@ -611,8 +1362,19 @@
           29
         ],
         "text_band": "top",
-        "source_placement": "원본 표시와 현행 동일 제품 또는 동일 주제 확인"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 28,
+          "kind": "underline",
+          "text": "노화 속도",
+          "x": 31,
+          "y": 17,
+          "w": 27,
+          "h": 0.8
+        }
+      ]
     },
     {
       "id": "v72-s019",
@@ -640,7 +1402,7 @@
         73
       ],
       "chunk": "choice-notes-nutrition-a.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -650,19 +1412,82 @@
         {
           "text": "얼굴 크기만 한 접시 5개가 최소 기준인데, 9접시 분량이다.",
           "status": "대표님 직접 판독"
+        },
+        {
+          "text": "적혈구가 바뀌는 데 최소 3개월. 장복(길게 복용 추천). 얼굴 크기만 한 접시 5개가 최소 기준인데, 9접시 분량이다.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            35
+          ]
+        },
+        {
+          "text": "출장 or 여행객.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            35
+          ]
+        },
+        {
+          "text": "비타민. 미네랄. 식물영양소.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            35
+          ]
+        },
+        {
+          "text": "부족한 영양소 기준으로 맞춘다.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            35
+          ]
+        },
+        {
+          "text": "최소량의 법칙",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            35
+          ]
         }
       ],
       "redraw": "minimum-barrel",
       "inline_layout": {
         "text_pages": [
-          35,
-          73
+          35
         ],
         "text_band": "top",
         "redraw_page": 34,
         "redraw_band": "bottom",
-        "source_placement": "원본 펼침 19 오른쪽 상단 두 줄·왼쪽 하단 최소량의 법칙 도식"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 35,
+          "kind": "circle",
+          "text": "더블엑스 S.O.P 1개월차 91,000원",
+          "x": 25,
+          "y": 31.9,
+          "w": 10.3,
+          "h": 2.1
+        },
+        {
+          "page": 35,
+          "kind": "circle",
+          "text": "더블엑스 PV 46,460",
+          "x": 11.4,
+          "y": 33.9,
+          "w": 9.4,
+          "h": 2.1
+        },
+        {
+          "page": 35,
+          "kind": "underline",
+          "text": "엘더베리 블루베리 블랙커런트 포도",
+          "x": 48,
+          "y": 92.3,
+          "w": 26.2,
+          "h": 0.7
+        }
+      ]
     },
     {
       "id": "v72-s020",
@@ -687,7 +1512,7 @@
         40
       ],
       "chunk": "choice-notes-nutrition-a.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -703,6 +1528,20 @@
           "pages": [
             40
           ]
+        },
+        {
+          "text": "크랜베리 농축물, 이눌린",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            40
+          ]
+        },
+        {
+          "text": "식약처 인정.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            40
+          ]
         }
       ],
       "inline_layout": {
@@ -710,8 +1549,64 @@
           40
         ],
         "text_band": "top",
-        "source_placement": "원본 펼침 필기 중 확인된 문구를 최신 제품 위치와 연결"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 40,
+          "kind": "highlight",
+          "text": "식약처 기능성 인정 국내 최초 식물 유래 체지방 감소 유산균",
+          "x": 8.2,
+          "y": 41.4,
+          "w": 37.4,
+          "h": 1.5
+        },
+        {
+          "page": 40,
+          "kind": "underline",
+          "text": "보장균수 100억 CFU",
+          "x": 9,
+          "y": 44.9,
+          "w": 15.1,
+          "h": 0.65
+        },
+        {
+          "page": 40,
+          "kind": "highlight",
+          "text": "뉴트리라이트만의 비타민 B군 함유 복합 기능성 포뮬러",
+          "x": 8.2,
+          "y": 45.7,
+          "w": 36,
+          "h": 1.7
+        },
+        {
+          "page": 40,
+          "kind": "highlight",
+          "text": "크랜베리농축물, 이눌린 등 꼼꼼하게 챙긴 부원료",
+          "x": 50.7,
+          "y": 54.1,
+          "w": 31,
+          "h": 1.9
+        },
+        {
+          "page": 39,
+          "kind": "underline",
+          "text": "밸런스 위드인 이뮤니티",
+          "x": 53.8,
+          "y": 10.1,
+          "w": 20.9,
+          "h": 0.7
+        },
+        {
+          "page": 39,
+          "kind": "highlight",
+          "text": "특허 공법 적용 8종 복합 프로바이오틱스",
+          "x": 54.1,
+          "y": 45.5,
+          "w": 31.0,
+          "h": 1.6
+        }
+      ]
     },
     {
       "id": "v72-s021",
@@ -751,12 +1646,26 @@
         41
       ],
       "chunk": "choice-notes-nutrition-a.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
           "text": "마이크로바이옴 (HEM Pharma)",
           "status": "원문 육안 판독 (일부)",
+          "pages": [
+            41
+          ]
+        },
+        {
+          "text": "장 아바타",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            41
+          ]
+        },
+        {
+          "text": "장 복제",
+          "status": "원본 필기 육안 확인",
           "pages": [
             41
           ]
@@ -767,8 +1676,19 @@
           41
         ],
         "text_band": "top",
-        "source_placement": "원본 펼침 필기 중 확인된 문구를 최신 제품 위치와 연결"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 41,
+          "kind": "underline",
+          "text": "PMAS 특허",
+          "x": 80.5,
+          "y": 13.4,
+          "w": 9,
+          "h": 0.6
+        }
+      ]
     },
     {
       "id": "v72-s023",
@@ -792,7 +1712,7 @@
         46
       ],
       "chunk": "choice-notes-nutrition-a.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -815,6 +1735,34 @@
           "pages": [
             46
           ]
+        },
+        {
+          "text": "비타민 A·D·E·K",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            46
+          ]
+        },
+        {
+          "text": "항산화 비타민. A·C·E",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            46
+          ]
+        },
+        {
+          "text": "역할 동일",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            46
+          ]
+        },
+        {
+          "text": "비타민 C + 단백질 = 콜라겐",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            46
+          ]
         }
       ],
       "inline_layout": {
@@ -822,8 +1770,28 @@
           46
         ],
         "text_band": "top",
-        "source_placement": "원본 펼침 필기 중 확인된 문구를 최신 제품 위치와 연결"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 46,
+          "kind": "arrow",
+          "text": "올데이 비타민 C 플러스 ↔ 아세로라 C",
+          "x": 43,
+          "y": 25.8,
+          "w": 10,
+          "h": 1.3
+        },
+        {
+          "page": 46,
+          "kind": "highlight",
+          "text": "약 8 시간 동안 천천히 용출되는 비타민 C",
+          "x": 10,
+          "y": 48.8,
+          "w": 25.4,
+          "h": 1.3
+        }
+      ]
     },
     {
       "id": "v72-s024",
@@ -848,7 +1816,7 @@
         49
       ],
       "chunk": "choice-notes-nutrition-a.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -857,14 +1825,36 @@
           "pages": [
             49
           ]
+        },
+        {
+          "text": "칼슘: 뼈 99%, 피 1%",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            49
+          ]
+        },
+        {
+          "text": "시너지.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            49
+          ]
+        },
+        {
+          "text": "Ca²⁺ · Mg²⁺",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            48
+          ]
         }
       ],
       "inline_layout": {
         "text_pages": [
+          48,
           49
         ],
         "text_band": "top",
-        "source_placement": "원본 펼침 필기 중 확인된 문구를 최신 제품 위치와 연결"
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
       }
     },
     {
@@ -890,7 +1880,7 @@
         51
       ],
       "chunk": "choice-notes-nutrition-a.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -913,14 +1903,51 @@
           "pages": [
             49
           ]
+        },
+        {
+          "text": "건기, 면역, 항산화.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            51
+          ]
+        },
+        {
+          "text": "비타민 A",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            49
+          ]
+        },
+        {
+          "text": "VB 대사 비타민, 에너지 비타민.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            47
+          ]
+        },
+        {
+          "text": "+ 스피루리나 (제품 원료)",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            47
+          ]
+        },
+        {
+          "text": "활력 대사↑↑",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            47
+          ]
         }
       ],
       "inline_layout": {
         "text_pages": [
-          49
+          47,
+          49,
+          51
         ],
         "text_band": "top",
-        "source_placement": "원본 펼침 필기 중 확인된 문구를 최신 제품 위치와 연결"
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
       }
     },
     {
@@ -948,7 +1975,7 @@
         54
       ],
       "chunk": "choice-notes-nutrition-a.js",
-      "transcription_status": "일부 표시 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -959,14 +1986,50 @@
           ],
           "kind": "red_check",
           "count": 1
+        },
+        {
+          "text": "VE",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            50
+          ]
+        },
+        {
+          "text": "강력한 항산화",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            50
+          ]
+        },
+        {
+          "text": "천연 항산화 비타민",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            50
+          ]
+        },
+        {
+          "text": "항산화 비타민",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            50
+          ]
+        },
+        {
+          "text": "비오틴",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            54
+          ]
         }
       ],
       "inline_layout": {
         "text_pages": [
+          50,
           54
         ],
         "text_band": "top",
-        "source_placement": "원본 표시와 동일 제품코드가 있는 현행 페이지 직접 대조"
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
       }
     },
     {
@@ -994,7 +2057,7 @@
         45
       ],
       "chunk": "choice-notes-nutrition-a.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -1010,15 +2073,89 @@
           "pages": [
             44
           ]
+        },
+        {
+          "text": "WHO 조건 기준.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            44
+          ]
+        },
+        {
+          "text": "푸로틴 + VC = 콜라겐",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            44
+          ]
+        },
+        {
+          "text": "Genetically Modified Organism",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            44
+          ]
+        },
+        {
+          "text": "피부, 보습.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            45
+          ]
+        },
+        {
+          "text": "+ 망간 + 칼슘.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            45
+          ]
         }
       ],
       "inline_layout": {
         "text_pages": [
-          44
+          44,
+          45
         ],
         "text_band": "top",
-        "source_placement": "원본 펼침 필기 중 확인된 문구를 최신 제품 위치와 연결"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 45,
+          "kind": "circle",
+          "text": "하이드라 액티브 1위 인증 표시",
+          "x": 24,
+          "y": 16,
+          "w": 6.5,
+          "h": 5
+        },
+        {
+          "page": 45,
+          "kind": "circle",
+          "text": "푸로틴 녹차맛 1위 인증 표시",
+          "x": 66,
+          "y": 16,
+          "w": 6.5,
+          "h": 5
+        },
+        {
+          "page": 45,
+          "kind": "highlight",
+          "text": "소화가 잘 되는 100% 순식물성 단백질",
+          "x": 11.5,
+          "y": 41.6,
+          "w": 26,
+          "h": 1.6
+        },
+        {
+          "page": 45,
+          "kind": "highlight",
+          "text": "피부 보습에 도움을 줄 수 있는 히알루론산 120 mg 함유",
+          "x": 11.5,
+          "y": 43.7,
+          "w": 36,
+          "h": 1.7
+        }
+      ]
     },
     {
       "id": "v72-s028",
@@ -1046,7 +2183,7 @@
         55
       ],
       "chunk": "choice-notes-nutrition-a.js",
-      "transcription_status": "일부 표시 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -1057,14 +2194,37 @@
           ],
           "kind": "red_check",
           "count": 1
+        },
+        {
+          "text": "치커리.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            37
+          ]
+        },
+        {
+          "text": "인지질.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            51
+          ]
+        },
+        {
+          "text": "효소",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            55
+          ]
         }
       ],
       "inline_layout": {
         "text_pages": [
+          37,
+          51,
           55
         ],
         "text_band": "top",
-        "source_placement": "원본 표시와 동일 제품코드가 있는 현행 페이지 직접 대조"
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
       }
     },
     {
@@ -1088,11 +2248,25 @@
         64
       ],
       "chunk": "choice-notes-nutrition-a.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
           "text": "인체적용시험 완료.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            64
+          ]
+        },
+        {
+          "text": "밀의 씨앗.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            64
+          ]
+        },
+        {
+          "text": "+ 치아",
           "status": "원본 필기 육안 확인",
           "pages": [
             64
@@ -1104,8 +2278,109 @@
           64
         ],
         "text_band": "top",
-        "source_placement": "원본 표시와 동일 제품코드가 있는 현행 페이지 직접 대조"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 64,
+          "kind": "highlight",
+          "text": "먹는 식물성 세라마이드로 전신 피부장벽 케어",
+          "x": 8.1,
+          "y": 41.7,
+          "w": 52.2,
+          "h": 1.35
+        },
+        {
+          "page": 64,
+          "kind": "highlight",
+          "text": "피부 보습에 도움, 자외선으로부터 피부 건강 유지에 도움",
+          "x": 9.1,
+          "y": 43.8,
+          "w": 37.0,
+          "h": 1.35
+        },
+        {
+          "page": 64,
+          "kind": "highlight",
+          "text": "비타민 C 1일 영양성분 기준치 100% 함유",
+          "x": 8.2,
+          "y": 45.8,
+          "w": 51.3,
+          "h": 1.35
+        },
+        {
+          "page": 64,
+          "kind": "highlight",
+          "text": "나이가 들수록 피부가 건조해지는 것을 느끼는 분",
+          "x": 8.2,
+          "y": 56.3,
+          "w": 28.8,
+          "h": 1.4
+        },
+        {
+          "page": 64,
+          "kind": "highlight",
+          "text": "자외선으로부터 피부를 지키고 싶은 분",
+          "x": 8.3,
+          "y": 58.1,
+          "w": 27.0,
+          "h": 1.4
+        },
+        {
+          "page": 64,
+          "kind": "highlight",
+          "text": "보습은 물론 피부장벽까지 근본적으로 관리하고 싶은 분",
+          "x": 8.3,
+          "y": 60.0,
+          "w": 35.0,
+          "h": 1.4
+        },
+        {
+          "page": 64,
+          "kind": "underline",
+          "text": "1일 1회/1회 2정",
+          "x": 8.2,
+          "y": 65.0,
+          "w": 13.0,
+          "h": 0.8
+        },
+        {
+          "page": 64,
+          "kind": "highlight",
+          "text": "2,500mg의 저분자 콜라겐과 비타민",
+          "x": 64.8,
+          "y": 41.7,
+          "w": 24.4,
+          "h": 1.4
+        },
+        {
+          "page": 64,
+          "kind": "highlight",
+          "text": "C로 생기 에너지 충전",
+          "x": 64.8,
+          "y": 43.7,
+          "w": 13.0,
+          "h": 1.4
+        },
+        {
+          "page": 64,
+          "kind": "highlight",
+          "text": "엘라스틴가수분해물, 히알루론산, 아",
+          "x": 65.0,
+          "y": 49.9,
+          "w": 23.3,
+          "h": 1.4
+        },
+        {
+          "page": 64,
+          "kind": "highlight",
+          "text": "누카사과추출물, 7가지 아미노산 등",
+          "x": 65.0,
+          "y": 51.9,
+          "w": 23.3,
+          "h": 1.4
+        }
+      ]
     },
     {
       "id": "v72-s030",
@@ -1128,8 +2403,59 @@
         56
       ],
       "chunk": "choice-notes-nutrition-b.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "오메가3 ① TG ② EE ③ rTG",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            56
+          ]
+        },
+        {
+          "text": "혈행",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            56
+          ]
+        },
+        {
+          "text": "눈·뇌·망막",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            56
+          ]
+        },
+        {
+          "text": "항산화 V.E",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            56
+          ]
+        },
+        {
+          "text": "A.C.E",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            56
+          ]
+        },
+        {
+          "text": "산패방지",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            56
+          ]
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          56
+        ],
+        "text_band": "top",
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      }
     },
     {
       "id": "v72-s031",
@@ -1152,8 +2478,71 @@
         59
       ],
       "chunk": "choice-notes-nutrition-b.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "배합 비율이 중요",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            59
+          ]
+        }
+      ],
+      "spatial_marks": [
+        {
+          "page": 59,
+          "kind": "text",
+          "text": "눈의 전체 관리",
+          "x": 55,
+          "y": 3,
+          "w": 26,
+          "h": 3
+        },
+        {
+          "page": 59,
+          "kind": "text",
+          "text": "라이코펜 · 루테인 · 지아잔틴",
+          "x": 55,
+          "y": 17.9,
+          "w": 33,
+          "h": 2.5
+        },
+        {
+          "page": 57,
+          "kind": "text",
+          "text": "베타카로틴",
+          "x": 12,
+          "y": 14,
+          "w": 18,
+          "h": 2.5
+        },
+        {
+          "page": 57,
+          "kind": "text",
+          "text": "DHA가 더 많다",
+          "x": 12,
+          "y": 83,
+          "w": 23,
+          "h": 2.5
+        },
+        {
+          "page": 57,
+          "kind": "highlight",
+          "text": "빌베리·마리골드·오렌지 등 다양한 식물농축물 함유",
+          "x": 11.5,
+          "y": 53.853658536585364,
+          "w": 23.75,
+          "h": 3.2195121951219514
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          59
+        ],
+        "text_band": "top",
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      }
     },
     {
       "id": "v72-s032",
@@ -1184,7 +2573,7 @@
         61
       ],
       "chunk": "choice-notes-nutrition-b.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -1193,15 +2582,100 @@
           "pages": [
             60
           ]
+        },
+        {
+          "text": "상어연골",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            59
+          ]
+        },
+        {
+          "text": "콜라겐 성분",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            59
+          ]
+        },
+        {
+          "text": "운동선수, 미용, 기사, 주부, 식당",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            59
+          ]
+        },
+        {
+          "text": "연골과 연골사이 물",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            59
+          ]
         }
       ],
       "inline_layout": {
         "text_pages": [
+          59,
           60
         ],
         "text_band": "top",
-        "source_placement": "원본 표시와 동일 제품코드가 있는 현행 페이지 직접 대조"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 61,
+          "kind": "text",
+          "text": "NK 세포 활성화",
+          "x": 24,
+          "y": 4,
+          "w": 32,
+          "h": 3
+        },
+        {
+          "page": 60,
+          "kind": "text",
+          "text": "엉겅퀴",
+          "x": 24,
+          "y": 13,
+          "w": 20,
+          "h": 2.5
+        },
+        {
+          "page": 60,
+          "kind": "highlight",
+          "text": "실리마린 하루 130 mg 제공",
+          "x": 8.3,
+          "y": 41.5,
+          "w": 38,
+          "h": 3.6
+        },
+        {
+          "page": 60,
+          "kind": "highlight",
+          "text": "각종 에너지 대사 생성에 필요한 5가지 비타민 B군",
+          "x": 8.3,
+          "y": 45.5,
+          "w": 38,
+          "h": 3.4
+        },
+        {
+          "page": 59,
+          "kind": "highlight",
+          "text": "글루코사민 & MSM 배합",
+          "x": 11.3,
+          "y": 41.6,
+          "w": 38,
+          "h": 3.4
+        },
+        {
+          "page": 59,
+          "kind": "highlight",
+          "text": "까다롭게 엄선한 부원료 4종",
+          "x": 11.3,
+          "y": 49.7,
+          "w": 38,
+          "h": 3.6
+        }
+      ]
     },
     {
       "id": "v72-s033",
@@ -1226,8 +2700,98 @@
         63
       ],
       "chunk": "choice-notes-nutrition-b.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "PMS 관련",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            62
+          ]
+        }
+      ],
+      "spatial_marks": [
+        {
+          "page": 62,
+          "kind": "check",
+          "text": "✓",
+          "x": 7,
+          "y": 50,
+          "w": 2,
+          "h": 2
+        },
+        {
+          "page": 62,
+          "kind": "highlight",
+          "text": "월경 전 정신적·신체적 불편함으로 일상생활에 영향을 받는 분",
+          "x": 8.5,
+          "y": 53.5,
+          "w": 24,
+          "h": 1.7
+        },
+        {
+          "page": 62,
+          "kind": "text",
+          "text": "40~50대부터 미리 준비",
+          "x": 45,
+          "y": 3,
+          "w": 35,
+          "h": 3
+        },
+        {
+          "page": 62,
+          "kind": "highlight",
+          "text": "1950년대부터 유럽과 북미 여성들이 갱년기 건강을 위해 널리 섭취해온 루바브 뿌리",
+          "x": 36.5,
+          "y": 41.45,
+          "w": 52,
+          "h": 1.7
+        },
+        {
+          "page": 62,
+          "kind": "highlight",
+          "text": "추출물을 1일 섭취량 기준 100% 함유한 제품",
+          "x": 37,
+          "y": 43.5,
+          "w": 38,
+          "h": 1.7
+        },
+        {
+          "page": 62,
+          "kind": "highlight",
+          "text": "갱년기를 겪고 있는 40~50대 여성",
+          "x": 36.5,
+          "y": 58.1,
+          "w": 24,
+          "h": 1.5
+        },
+        {
+          "page": 62,
+          "kind": "highlight",
+          "text": "기능성 원료인 루바브 뿌리 추출물의 인체적용시험 결과, 안면홍조의 개선 및 갱년기 증상 평가지수(MRS II)의",
+          "x": 36.5,
+          "y": 78.6,
+          "w": 52,
+          "h": 1.7
+        },
+        {
+          "page": 62,
+          "kind": "highlight",
+          "text": "총점과 11개 모든 세부 항목이 대조군 대비 유의한 감소 확인",
+          "x": 36.5,
+          "y": 80.2,
+          "w": 40,
+          "h": 1.7
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          62
+        ],
+        "text_band": "top",
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      }
     },
     {
       "id": "v72-s034",
@@ -1255,7 +2819,7 @@
         65
       ],
       "chunk": "choice-notes-nutrition-b.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -1271,8 +2835,208 @@
           65
         ],
         "text_band": "top",
-        "source_placement": "원본 표시와 동일 제품코드가 있는 현행 페이지 직접 대조"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 65,
+          "kind": "text",
+          "text": "깊은 수면",
+          "x": 55,
+          "y": 3,
+          "w": 20,
+          "h": 3
+        },
+        {
+          "page": 65,
+          "kind": "highlight",
+          "text": "개별인정형원료 함유 제품 (머슬파워 부스터)",
+          "x": 29.2,
+          "y": 18.2,
+          "w": 8.7,
+          "h": 2.8
+        },
+        {
+          "page": 65,
+          "kind": "highlight",
+          "text": "개별인정형원료 함유 제품 (굿 슬립 밸런스)",
+          "x": 75.5,
+          "y": 18.2,
+          "w": 8.6,
+          "h": 2.8
+        },
+        {
+          "page": 65,
+          "kind": "highlight",
+          "text": "잠드는 데 시간이 오래 걸리는 분",
+          "x": 54,
+          "y": 66.6,
+          "w": 23,
+          "h": 1.7
+        },
+        {
+          "page": 65,
+          "kind": "highlight",
+          "text": "수면 효율 증가",
+          "x": 54,
+          "y": 84.2,
+          "w": 9,
+          "h": 1.4
+        },
+        {
+          "page": 65,
+          "kind": "highlight",
+          "text": "수면 입면 시간 감소",
+          "x": 71.5,
+          "y": 84.2,
+          "w": 15,
+          "h": 1.4
+        },
+        {
+          "page": 65,
+          "kind": "highlight",
+          "text": "총 수면 시간 증가",
+          "x": 54,
+          "y": 85.8,
+          "w": 12,
+          "h": 1.4
+        },
+        {
+          "page": 65,
+          "kind": "highlight",
+          "text": "주간졸음측정표(ESS) 개선",
+          "x": 54,
+          "y": 87.5,
+          "w": 15,
+          "h": 1.4
+        },
+        {
+          "page": 65,
+          "kind": "highlight",
+          "text": "미강 주정 추출물",
+          "x": 53.7,
+          "y": 81,
+          "w": 12,
+          "h": 1.3
+        },
+        {
+          "page": 65,
+          "kind": "highlight",
+          "text": "블랙엘더베리추출물분말, 감태추출물분말, 산조인추출분말, 라벤더추출",
+          "x": 54,
+          "y": 54,
+          "w": 37.9,
+          "h": 1.7
+        },
+        {
+          "page": 65,
+          "kind": "highlight",
+          "text": "분말, 캐모마일추출물분말, 레몬밤추출물분말 등",
+          "x": 54,
+          "y": 56,
+          "w": 37.9,
+          "h": 1.7
+        },
+        {
+          "page": 65,
+          "kind": "highlight",
+          "text": "미강 주정 추출물[미강(국산)], 감태추출물분말",
+          "x": 59,
+          "y": 75.3,
+          "w": 32,
+          "h": 1.5
+        },
+        {
+          "page": 65,
+          "kind": "highlight",
+          "text": "밀크칼슘(뉴질랜드산)",
+          "x": 54,
+          "y": 77.4,
+          "w": 15,
+          "h": 1.5
+        },
+        {
+          "page": 65,
+          "kind": "text",
+          "text": "수면",
+          "x": 49,
+          "y": 53,
+          "w": 5,
+          "h": 2
+        },
+        {
+          "page": 65,
+          "kind": "text",
+          "text": "입면시간 ↓",
+          "x": 75,
+          "y": 67.9,
+          "w": 15,
+          "h": 2
+        },
+        {
+          "page": 58,
+          "kind": "highlight",
+          "text": "식후 혈당 상승 억제에 도움을 줄 수 있는 바나바잎 추출물을",
+          "x": 8.3,
+          "y": 41.6,
+          "w": 38,
+          "h": 1.8
+        },
+        {
+          "page": 58,
+          "kind": "highlight",
+          "text": "높은 순도(20%)로 함유",
+          "x": 9,
+          "y": 43.5,
+          "w": 25,
+          "h": 1.8
+        },
+        {
+          "page": 58,
+          "kind": "highlight",
+          "text": "기능성 원료 바나바잎 추출물의 인체적용시험 결과, 혈당 수치의 유의적 감소",
+          "x": 8.3,
+          "y": 74.4,
+          "w": 36,
+          "h": 1.5
+        },
+        {
+          "page": 58,
+          "kind": "highlight",
+          "text": "충분한 물과 함께 드십시오",
+          "x": 22,
+          "y": 66.6,
+          "w": 25,
+          "h": 1.6
+        },
+        {
+          "page": 58,
+          "kind": "check",
+          "text": "✓",
+          "x": 43,
+          "y": 69,
+          "w": 3,
+          "h": 3
+        },
+        {
+          "page": 60,
+          "kind": "highlight",
+          "text": "콧물, 재채기, 코막힘 등 과민 반응에 의한 코 상태 개선에 도움",
+          "x": 50.5,
+          "y": 41.4,
+          "w": 38,
+          "h": 2
+        },
+        {
+          "page": 60,
+          "kind": "highlight",
+          "text": "을 줄 수 있는 개별인정형원료 피카오프레토 분말 등 복합물 함유",
+          "x": 51,
+          "y": 43.5,
+          "w": 38,
+          "h": 3.4
+        }
+      ]
     },
     {
       "id": "v72-s035",
@@ -1298,7 +3062,7 @@
         67
       ],
       "chunk": "choice-notes-nutrition-b.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -1333,8 +3097,154 @@
           67
         ],
         "text_band": "top",
-        "source_placement": "원본 표시와 동일 제품코드가 있는 현행 페이지 직접 대조"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 67,
+          "kind": "text",
+          "text": "홍화씨.",
+          "x": 11,
+          "y": 14,
+          "w": 15,
+          "h": 2.5
+        },
+        {
+          "page": 67,
+          "kind": "text",
+          "text": "기름은 기름으로",
+          "x": 12,
+          "y": 78,
+          "w": 32,
+          "h": 2.5
+        },
+        {
+          "page": 67,
+          "kind": "text",
+          "text": "에너지 대사↑↑",
+          "x": 55,
+          "y": 74,
+          "w": 25,
+          "h": 2.5
+        },
+        {
+          "page": 67,
+          "kind": "highlight",
+          "text": "리놀레산 함량이 높은 홍화씨유 유래 CLA 함유",
+          "x": 11.375,
+          "y": 41.170731707317074,
+          "w": 34.75,
+          "h": 1.6585365853658536
+        },
+        {
+          "page": 67,
+          "kind": "highlight",
+          "text": "체지방으로 인한 문제가 있는 분",
+          "x": 11.375,
+          "y": 52.0,
+          "w": 31.25,
+          "h": 1.7560975609756098
+        },
+        {
+          "page": 67,
+          "kind": "highlight",
+          "text": "체지방이 축적되어 고민인 분",
+          "x": 11.375,
+          "y": 56.0,
+          "w": 31.25,
+          "h": 1.6585365853658536
+        },
+        {
+          "page": 67,
+          "kind": "highlight",
+          "text": "탄수화물의 지방으로 전환을 억제",
+          "x": 53.5,
+          "y": 41.26829268292683,
+          "w": 35.0,
+          "h": 1.7560975609756098
+        },
+        {
+          "page": 67,
+          "kind": "underline",
+          "text": "체내 에너지 생성에 필요한 나이아신 함유",
+          "x": 53.5,
+          "y": 48.48780487804878,
+          "w": 35.0,
+          "h": 0.2926829268292683
+        },
+        {
+          "page": 66,
+          "kind": "text",
+          "text": "L-카르니틴",
+          "x": 55,
+          "y": 15,
+          "w": 25,
+          "h": 2.5
+        },
+        {
+          "page": 66,
+          "kind": "text",
+          "text": "콜레스테롤 개선",
+          "x": 55,
+          "y": 18,
+          "w": 25,
+          "h": 2.5
+        },
+        {
+          "page": 66,
+          "kind": "highlight",
+          "text": "뉴트리라이트가 직접 재배한 강낭콩(부원료)도 함유",
+          "x": 8.25,
+          "y": 43.41463414634146,
+          "w": 39.375,
+          "h": 1.6585365853658536
+        },
+        {
+          "page": 66,
+          "kind": "highlight",
+          "text": "대두추출물 및 파슬리잎분말 등 부원료 함유",
+          "x": 8.25,
+          "y": 45.36585365853659,
+          "w": 39.375,
+          "h": 1.6585365853658536
+        },
+        {
+          "page": 66,
+          "kind": "highlight",
+          "text": "평소 콜레스테롤 등 지방이 많이 함유된 음식 즐겨 섭취",
+          "x": 50.625,
+          "y": 50.24390243902439,
+          "w": 38.125,
+          "h": 1.6585365853658536
+        },
+        {
+          "page": 66,
+          "kind": "highlight",
+          "text": "콜레스테롤이 풍부한 육류, 해산물, 알류 등을 즐기는 분",
+          "x": 50.625,
+          "y": 52.09756097560975,
+          "w": 38.125,
+          "h": 1.6585365853658536
+        },
+        {
+          "page": 66,
+          "kind": "highlight",
+          "text": "콜레스테롤 수준을 관리해야 하는 분",
+          "x": 50.625,
+          "y": 55.80487804878049,
+          "w": 38.125,
+          "h": 1.6585365853658536
+        },
+        {
+          "page": 66,
+          "kind": "underline",
+          "text": "식사 시 또는 식사 30분 전에 물과 함께 드십시오",
+          "x": 50.625,
+          "y": 60.19512195121951,
+          "w": 38.125,
+          "h": 0.2926829268292683
+        }
+      ]
     },
     {
       "id": "v72-s036",
@@ -1352,7 +3262,7 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-nutrition-b.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
+      "transcription_status": "원본 전체 보존 · 현행 매칭 또는 판독 확인 필요",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인"
     },
     {
@@ -1378,11 +3288,18 @@
         77
       ],
       "chunk": "choice-notes-nutrition-b.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
           "text": "+ Ca²⁺, Vc",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            76
+          ]
+        },
+        {
+          "text": "한국영양학회 + Amway 공동 연구 = NQ 지수",
           "status": "원본 필기 육안 확인",
           "pages": [
             76
@@ -1394,8 +3311,91 @@
           76
         ],
         "text_band": "top",
-        "source_placement": "원본 표시와 동일 제품코드가 있는 현행 페이지 직접 대조"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 76,
+          "kind": "text",
+          "text": "NQ 지수. 어린이영양지수",
+          "x": 11,
+          "y": 3,
+          "w": 45,
+          "h": 2.5
+        },
+        {
+          "page": 76,
+          "kind": "text",
+          "text": "딸기맛",
+          "x": 11,
+          "y": 76,
+          "w": 24,
+          "h": 2.5
+        },
+        {
+          "page": 76,
+          "kind": "text",
+          "text": "+ Ca²⁺, Vc",
+          "x": 53,
+          "y": 77,
+          "w": 24,
+          "h": 2.5
+        },
+        {
+          "page": 76,
+          "kind": "text",
+          "text": "흡수에 집중",
+          "x": 53,
+          "y": 80,
+          "w": 24,
+          "h": 2.5
+        },
+        {
+          "page": 76,
+          "kind": "highlight",
+          "text": "키즈 더블엑스",
+          "x": 11,
+          "y": 6.2,
+          "w": 28,
+          "h": 1.5
+        },
+        {
+          "page": 76,
+          "kind": "highlight",
+          "text": "9가지 필수 아미노산과 11가지 불필수 아미노산뿐 아니라 칼슘과 비타민 C 등 함유",
+          "x": 50.625,
+          "y": 43.41463414634146,
+          "w": 38.375,
+          "h": 3.4146341463414633
+        },
+        {
+          "page": 76,
+          "kind": "highlight",
+          "text": "성장기 어린이(만 2세 이상) 및 청소년, 식사량이 감소하는 성인 및 노년층",
+          "x": 50.625,
+          "y": 54.34146341463415,
+          "w": 38.125,
+          "h": 3.317073170731707
+        },
+        {
+          "page": 77,
+          "kind": "highlight",
+          "text": "장 건강을 위한 프로바이오틱스, 유해산소로부터 세포 보호 돕는 비타민 C, 정상적인 면역기능을 위한 아연",
+          "x": 11.5,
+          "y": 41.170731707317074,
+          "w": 38.125,
+          "h": 5.073170731707317
+        },
+        {
+          "page": 77,
+          "kind": "highlight",
+          "text": "어린이집, 유치원, 학교 등 단체생활을 하는 어린이와 청소년",
+          "x": 11.5,
+          "y": 54.24390243902439,
+          "w": 38.125,
+          "h": 1.853658536585366
+        }
+      ]
     },
     {
       "id": "v72-s038",
@@ -1417,8 +3417,34 @@
         77
       ],
       "chunk": "choice-notes-nutrition-b.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [],
+      "spatial_marks": [
+        {
+          "page": 77,
+          "kind": "highlight",
+          "text": "EPA 및 DHA 550 mg, 비타민 C 74 mg, 비타민 E 5 mg",
+          "x": 54,
+          "y": 44,
+          "w": 36,
+          "h": 4
+        },
+        {
+          "page": 77,
+          "kind": "highlight",
+          "text": "생선 냄새에 예민한 청소년, 성인, 노인 등 온 가족",
+          "x": 53.75,
+          "y": 56.390243902439025,
+          "w": 37.875,
+          "h": 1.5609756097560976
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [],
+        "text_band": "top",
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      }
     },
     {
       "id": "v72-s039",
@@ -1436,7 +3462,7 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-nutrition-b.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
+      "transcription_status": "원본 전체 보존 · 현행 매칭 또는 판독 확인 필요",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인"
     },
     {
@@ -1459,8 +3485,43 @@
         78
       ],
       "chunk": "choice-notes-nutrition-b.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [],
+      "spatial_marks": [
+        {
+          "page": 78,
+          "kind": "highlight",
+          "text": "단백질(8g), 고식이섬유(4.3g), 11가지 비타민 무기질, 36가지 식물 원료 및 가르시니아캄보지아추출분말",
+          "x": 8.25,
+          "y": 41.170731707317074,
+          "w": 37.75,
+          "h": 4.878048780487805
+        },
+        {
+          "page": 78,
+          "kind": "highlight",
+          "text": "출퇴근 시 간편한 한 끼 식사를 원하는 다이어터",
+          "x": 8.25,
+          "y": 59.707317073170735,
+          "w": 37.75,
+          "h": 2.1463414634146343
+        },
+        {
+          "page": 78,
+          "kind": "highlight",
+          "text": "99 kcal/1개(28g)",
+          "x": 8.25,
+          "y": 64.29268292682927,
+          "w": 14.0,
+          "h": 1.7560975609756098
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [],
+        "text_band": "top",
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      }
     },
     {
       "id": "v72-s041",
@@ -1484,7 +3545,7 @@
         84
       ],
       "chunk": "choice-notes-nutrition-b.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -1500,8 +3561,46 @@
           83
         ],
         "text_band": "top",
-        "source_placement": "원본 표시와 동일 제품코드가 있는 현행 페이지 직접 대조"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 83,
+          "kind": "text",
+          "text": "영양주스",
+          "x": 75,
+          "y": 56,
+          "w": 20,
+          "h": 2.5
+        },
+        {
+          "page": 83,
+          "kind": "underline",
+          "text": "45회 분량",
+          "x": 80.875,
+          "y": 60.58536585365854,
+          "w": 10.625,
+          "h": 0.2926829268292683
+        },
+        {
+          "page": 83,
+          "kind": "highlight",
+          "text": "자사 농장에서 재배한 아세로라체리농축물 및 비타민 B, 비타민 C, 아연 함유",
+          "x": 49.125,
+          "y": 68.0,
+          "w": 42.25,
+          "h": 3.4146341463414633
+        },
+        {
+          "page": 83,
+          "kind": "highlight",
+          "text": "너무 차가운 물에서는 식이섬유로 인해 잘 안 녹을 수 있으니 상온의 물을 사용하세요",
+          "x": 49.125,
+          "y": 81.26829268292683,
+          "w": 42.25,
+          "h": 3.5121951219512195
+        }
+      ]
     },
     {
       "id": "v72-s042",
@@ -1532,12 +3631,19 @@
         73
       ],
       "chunk": "choice-notes-nutrition-b.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
           "text": "SOP or 장스오.",
           "status": "원본 손글씨 육안 확인",
+          "pages": [
+            69
+          ]
+        },
+        {
+          "text": "한번씩 사용",
+          "status": "원본 필기 육안 확인",
           "pages": [
             69
           ]
@@ -1548,8 +3654,73 @@
           69
         ],
         "text_band": "top",
-        "source_placement": "커스터마이즈드 팩 에너지팩·밸런스팩 117872K/117874K, 과거 개인 학습 메모"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 69,
+          "kind": "text",
+          "text": "SOP or 장스오.",
+          "x": 12,
+          "y": 3,
+          "w": 28,
+          "h": 2.5
+        },
+        {
+          "page": 69,
+          "kind": "highlight",
+          "text": "균형 잡힌 신체 활동과 관절 건강",
+          "x": 53.75,
+          "y": 6.2439024390243905,
+          "w": 38.125,
+          "h": 1.6585365853658536
+        },
+        {
+          "page": 69,
+          "kind": "highlight",
+          "text": "등산, 테니스, 골프 등 관절에 무리가 가기 쉬운 운동 즐기는 분",
+          "x": 53.75,
+          "y": 72.0,
+          "w": 38.125,
+          "h": 1.951219512195122
+        },
+        {
+          "page": 70,
+          "kind": "text",
+          "text": "+ 칼맥디",
+          "x": 54,
+          "y": 15,
+          "w": 25,
+          "h": 2.5
+        },
+        {
+          "page": 70,
+          "kind": "highlight",
+          "text": "비·디에이치에이 블렌드 눈의 영양 공급을 도와주는 베타카로틴과 두뇌와 망막의 구성 성분 DHA 풍부",
+          "x": 8.25,
+          "y": 56.97560975609756,
+          "w": 38.125,
+          "h": 3.6097560975609757
+        },
+        {
+          "page": 70,
+          "kind": "highlight",
+          "text": "뼈가 약해지기 쉬운 여성",
+          "x": 50.625,
+          "y": 71.70731707317073,
+          "w": 38.125,
+          "h": 1.5609756097560976
+        },
+        {
+          "page": 70,
+          "kind": "highlight",
+          "text": "칼슘 보충과 뼈 건강 관리가 절실한 장·노년층",
+          "x": 50.625,
+          "y": 75.51219512195122,
+          "w": 38.125,
+          "h": 1.7560975609756098
+        }
+      ]
     },
     {
       "id": "v72-s043",
@@ -1575,7 +3746,7 @@
         73
       ],
       "chunk": "choice-notes-nutrition-b.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -1591,8 +3762,118 @@
           71
         ],
         "text_band": "top",
-        "source_placement": "데일리 플러스 액티브 305963K/124805K, 기존 대상자 학습 메모"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 71,
+          "kind": "text",
+          "text": "20대 직장인.",
+          "x": 12,
+          "y": 81,
+          "w": 28,
+          "h": 2.5
+        },
+        {
+          "page": 71,
+          "kind": "highlight",
+          "text": "지친 간을 돌볼 틈이 없는 나를 위한 1일 1팩 맞춤 영양",
+          "x": 11.5,
+          "y": 6.2439024390243905,
+          "w": 37.875,
+          "h": 5.2682926829268295
+        },
+        {
+          "page": 71,
+          "kind": "highlight",
+          "text": "몸보다 눈이 바쁜 나를 위한 1일 1팩 맞춤 영양",
+          "x": 53.75,
+          "y": 6.2439024390243905,
+          "w": 38.125,
+          "h": 5.2682926829268295
+        },
+        {
+          "page": 71,
+          "kind": "highlight",
+          "text": "개별인정형원료 함유 제품",
+          "x": 70.625,
+          "y": 15.707317073170731,
+          "w": 8.25,
+          "h": 2.8292682926829267
+        },
+        {
+          "page": 71,
+          "kind": "highlight",
+          "text": "데일리 플러스 12가지 비타민과 9가지 무기질",
+          "x": 11.5,
+          "y": 50.146341463414636,
+          "w": 38.0,
+          "h": 3.902439024390244
+        },
+        {
+          "page": 71,
+          "kind": "highlight",
+          "text": "밀크씨슬 이엑스",
+          "x": 11.5,
+          "y": 54.63414634146341,
+          "w": 19.75,
+          "h": 1.5609756097560976
+        },
+        {
+          "page": 71,
+          "kind": "highlight",
+          "text": "아세로라 C",
+          "x": 11.5,
+          "y": 57.853658536585364,
+          "w": 13.75,
+          "h": 1.6585365853658536
+        },
+        {
+          "page": 71,
+          "kind": "highlight",
+          "text": "데일리 플러스 12가지 비타민과 9가지 무기질",
+          "x": 53.75,
+          "y": 50.146341463414636,
+          "w": 37.875,
+          "h": 3.902439024390244
+        },
+        {
+          "page": 71,
+          "kind": "highlight",
+          "text": "비전 헬스",
+          "x": 53.75,
+          "y": 54.4390243902439,
+          "w": 12.5,
+          "h": 1.6585365853658536
+        },
+        {
+          "page": 71,
+          "kind": "highlight",
+          "text": "아세로라 C",
+          "x": 53.75,
+          "y": 57.853658536585364,
+          "w": 12.5,
+          "h": 1.6585365853658536
+        },
+        {
+          "page": 71,
+          "kind": "highlight",
+          "text": "컴퓨터, 스마트폰 등의 전자기기를 장시간 사용하는 분",
+          "x": 53.75,
+          "y": 67.41463414634147,
+          "w": 37.875,
+          "h": 1.7560975609756098
+        },
+        {
+          "page": 71,
+          "kind": "highlight",
+          "text": "눈이 흐릿하고 침침해진 현대인",
+          "x": 53.75,
+          "y": 69.65853658536585,
+          "w": 31.25,
+          "h": 1.6585365853658536
+        }
+      ]
     },
     {
       "id": "v72-s044",
@@ -1626,8 +3907,70 @@
         73
       ],
       "chunk": "choice-notes-nutrition-b.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [],
+      "spatial_marks": [
+        {
+          "page": 73,
+          "kind": "highlight",
+          "text": "에너지 팩",
+          "x": 11,
+          "y": 44,
+          "w": 11,
+          "h": 2
+        },
+        {
+          "page": 73,
+          "kind": "highlight",
+          "text": "밸런스 팩",
+          "x": 31,
+          "y": 44,
+          "w": 13,
+          "h": 2
+        },
+        {
+          "page": 73,
+          "kind": "highlight",
+          "text": "뉴트리 파이토 푸로틴(900 g)",
+          "x": 51,
+          "y": 68,
+          "w": 18,
+          "h": 5
+        },
+        {
+          "page": 73,
+          "kind": "highlight",
+          "text": "더블엑스 10데이즈",
+          "x": 67,
+          "y": 10,
+          "w": 24,
+          "h": 2
+        },
+        {
+          "page": 73,
+          "kind": "highlight",
+          "text": "96,000원",
+          "x": 81,
+          "y": 31,
+          "w": 8,
+          "h": 2
+        },
+        {
+          "page": 73,
+          "kind": "highlight",
+          "text": "PV 49,050 BV 87,300",
+          "x": 66,
+          "y": 33,
+          "w": 25,
+          "h": 2
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [],
+        "text_band": "top",
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      }
     },
     {
       "id": "v72-s045",
@@ -1655,7 +3998,7 @@
         84
       ],
       "chunk": "choice-notes-nutrition-b.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
+      "transcription_status": "원본 전체 보존 · 현행 매칭 또는 판독 확인 필요",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
     },
     {
@@ -1679,7 +4022,7 @@
         87
       ],
       "chunk": "choice-notes-nutrition-b.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -1695,8 +4038,46 @@
           87
         ],
         "text_band": "top",
-        "source_placement": "엔 바이 뉴트리라이트 공통 소개 옆 개인 학습 메모"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 87,
+          "kind": "text",
+          "text": "가격 낮음.",
+          "x": 34,
+          "y": 12,
+          "w": 12,
+          "h": 3
+        },
+        {
+          "page": 87,
+          "kind": "highlight",
+          "text": "4000 IU가 쏙!",
+          "x": 12,
+          "y": 43.5,
+          "w": 15,
+          "h": 1.7
+        },
+        {
+          "page": 87,
+          "kind": "highlight",
+          "text": "총 8종의 멀티비타민과 미네랄",
+          "x": 40,
+          "y": 44,
+          "w": 25,
+          "h": 3
+        },
+        {
+          "page": 87,
+          "kind": "highlight",
+          "text": "6종의 부원료",
+          "x": 54,
+          "y": 56,
+          "w": 10,
+          "h": 1.6
+        }
+      ]
     },
     {
       "id": "v72-s047",
@@ -1723,8 +4104,79 @@
         89
       ],
       "chunk": "choice-notes-nutrition-b.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [],
+      "spatial_marks": [
+        {
+          "page": 87,
+          "kind": "text",
+          "text": "시네트롤",
+          "x": 82,
+          "y": 31,
+          "w": 12,
+          "h": 3
+        },
+        {
+          "page": 88,
+          "kind": "highlight",
+          "text": "베타카로틴과 눈의 중심(황반)을 보호하는 데 도움을 줄 수 있는 마리골드꽃추출물(루테인)",
+          "x": 50,
+          "y": 44,
+          "w": 38,
+          "h": 6
+        },
+        {
+          "page": 89,
+          "kind": "text",
+          "text": "+ 아티스트리",
+          "x": 77,
+          "y": 33,
+          "w": 19,
+          "h": 3
+        },
+        {
+          "page": 89,
+          "kind": "highlight",
+          "text": "글루타치온 효모추출물 137 mg",
+          "x": 11,
+          "y": 41.5,
+          "w": 39,
+          "h": 2
+        },
+        {
+          "page": 89,
+          "kind": "highlight",
+          "text": "구강 점막으로 바로 흡수",
+          "x": 12,
+          "y": 46,
+          "w": 37,
+          "h": 3
+        },
+        {
+          "page": 89,
+          "kind": "highlight",
+          "text": "특허받은 기술",
+          "x": 11,
+          "y": 50,
+          "w": 18,
+          "h": 2
+        },
+        {
+          "page": 89,
+          "kind": "underline",
+          "text": "글루타치온 75% 미국산",
+          "x": 22,
+          "y": 69,
+          "w": 25,
+          "h": 0.3
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [],
+        "text_band": "top",
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      }
     },
     {
       "id": "v72-s048",
@@ -1748,12 +4200,19 @@
         90
       ],
       "chunk": "choice-notes-nutrition-b.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
           "text": "BCAA",
           "status": "원본 손글씨 육안 확인",
+          "pages": [
+            90
+          ]
+        },
+        {
+          "text": "류신↑↑",
+          "status": "원본 필기 육안 확인",
           "pages": [
             90
           ]
@@ -1764,8 +4223,118 @@
           90
         ],
         "text_band": "top",
-        "source_placement": "XS 에센셜 아미노 127109K, 원본에 밑줄 표시"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 88,
+          "kind": "underline",
+          "text": "PV 3,990",
+          "x": 17,
+          "y": 37.9,
+          "w": 8,
+          "h": 0.3
+        },
+        {
+          "page": 88,
+          "kind": "highlight",
+          "text": "프리미엄 견과와 건과 8종",
+          "x": 8,
+          "y": 41.5,
+          "w": 38,
+          "h": 3
+        },
+        {
+          "page": 88,
+          "kind": "highlight",
+          "text": "불순물과 먼지가 없도록 하나하나 깨끗하게 세척",
+          "x": 8,
+          "y": 52,
+          "w": 39,
+          "h": 3
+        },
+        {
+          "page": 88,
+          "kind": "highlight",
+          "text": "롯데웰푸드(주)안산공장",
+          "x": 16,
+          "y": 63,
+          "w": 20,
+          "h": 1.6
+        },
+        {
+          "page": 90,
+          "kind": "text",
+          "text": "BCAA",
+          "x": 42,
+          "y": 52,
+          "w": 12,
+          "h": 3
+        },
+        {
+          "page": 90,
+          "kind": "text",
+          "text": "프로틴과 함께.",
+          "x": 49,
+          "y": 55,
+          "w": 20,
+          "h": 3
+        },
+        {
+          "page": 90,
+          "kind": "highlight",
+          "text": "필수아미노산 9종 포함 10가지 아미노산 4,100 mg 함유",
+          "x": 8,
+          "y": 74.4,
+          "w": 38,
+          "h": 2
+        },
+        {
+          "page": 90,
+          "kind": "highlight",
+          "text": "BCAA 밸런스 5:1:1",
+          "x": 26,
+          "y": 76,
+          "w": 15,
+          "h": 2
+        },
+        {
+          "page": 90,
+          "kind": "highlight",
+          "text": "L-로이신(류신), L-이소로이신, L-발린 비율",
+          "x": 8,
+          "y": 78,
+          "w": 35,
+          "h": 2
+        },
+        {
+          "page": 90,
+          "kind": "highlight",
+          "text": "칼로리 부담 없이",
+          "x": 8,
+          "y": 80,
+          "w": 14,
+          "h": 1.7
+        },
+        {
+          "page": 90,
+          "kind": "circle",
+          "text": "L-로이신",
+          "x": 54,
+          "y": 78,
+          "w": 8,
+          "h": 2.5
+        },
+        {
+          "page": 90,
+          "kind": "underline",
+          "text": "1회 섭취량 당(7.4 g) 25 kcal",
+          "x": 51,
+          "y": 93.5,
+          "w": 20,
+          "h": 0.3
+        }
+      ]
     },
     {
       "id": "v72-s049",
@@ -1790,8 +4359,61 @@
         93
       ],
       "chunk": "choice-notes-nutrition-b.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [],
+      "spatial_marks": [
+        {
+          "page": 93,
+          "kind": "highlight",
+          "text": "저분자콜라겐펩타이드",
+          "x": 42,
+          "y": 48.5,
+          "w": 20,
+          "h": 2
+        },
+        {
+          "page": 93,
+          "kind": "highlight",
+          "text": "비타민 B군 5종",
+          "x": 42,
+          "y": 52.5,
+          "w": 14,
+          "h": 1.7
+        },
+        {
+          "page": 93,
+          "kind": "highlight",
+          "text": "타우린",
+          "x": 69,
+          "y": 50.5,
+          "w": 9,
+          "h": 1.8
+        },
+        {
+          "page": 93,
+          "kind": "highlight",
+          "text": "저칼로리",
+          "x": 69,
+          "y": 48.5,
+          "w": 9,
+          "h": 1.8
+        },
+        {
+          "page": 93,
+          "kind": "highlight",
+          "text": "로우슈거",
+          "x": 42,
+          "y": 79.8,
+          "w": 11,
+          "h": 1.7
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [],
+        "text_band": "top",
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      }
     },
     {
       "id": "v72-s060",
@@ -1813,7 +4435,7 @@
         112
       ],
       "chunk": "choice-notes-beauty.js",
-      "transcription_status": "일부 표시 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -1831,8 +4453,55 @@
           112
         ],
         "text_band": "top",
-        "source_placement": "원본 표시와 현행 동일 제품 또는 동일 주제 확인"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 112,
+          "kind": "text",
+          "text": "9년 연구",
+          "x": 5,
+          "y": 2,
+          "w": 14,
+          "h": 3
+        },
+        {
+          "page": 112,
+          "kind": "circle",
+          "text": "듀얼 고주파",
+          "x": 8,
+          "y": 51,
+          "w": 10,
+          "h": 2
+        },
+        {
+          "page": 112,
+          "kind": "circle",
+          "text": "초음파",
+          "x": 8,
+          "y": 53,
+          "w": 9,
+          "h": 2
+        },
+        {
+          "page": 112,
+          "kind": "check",
+          "text": "주름 개선 기능성 화장품",
+          "x": 57,
+          "y": 23,
+          "w": 3,
+          "h": 3
+        },
+        {
+          "page": 112,
+          "kind": "check",
+          "text": "미백 기능성 화장품",
+          "x": 57,
+          "y": 26,
+          "w": 3,
+          "h": 3
+        }
+      ]
     },
     {
       "id": "v72-s061",
@@ -1855,7 +4524,7 @@
         114
       ],
       "chunk": "choice-notes-beauty.js",
-      "transcription_status": "일부 표시 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -1873,8 +4542,55 @@
           114
         ],
         "text_band": "top",
-        "source_placement": "스킨 뉴트리션 비타민 C + 히알루론산 트리플 액션 125517K, 기존 광고 체크 표시"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 114,
+          "kind": "check",
+          "text": "비타민 C + 히알루론산 트리플 액션",
+          "x": 2,
+          "y": 31,
+          "w": 6,
+          "h": 5
+        },
+        {
+          "page": 114,
+          "kind": "highlight",
+          "text": "트리플 비타민",
+          "x": 6,
+          "y": 58,
+          "w": 23,
+          "h": 2
+        },
+        {
+          "page": 114,
+          "kind": "highlight",
+          "text": "트리플 히알루론산",
+          "x": 62,
+          "y": 58,
+          "w": 26,
+          "h": 2
+        },
+        {
+          "page": 114,
+          "kind": "circle",
+          "text": "6개월차 제품 무료 증정",
+          "x": 39,
+          "y": 86,
+          "w": 10,
+          "h": 5
+        },
+        {
+          "page": 114,
+          "kind": "circle",
+          "text": "12개월차 제품 무료 증정",
+          "x": 80,
+          "y": 86,
+          "w": 10,
+          "h": 5
+        }
+      ]
     },
     {
       "id": "v72-s068",
@@ -1896,7 +4612,7 @@
         129
       ],
       "chunk": "choice-notes-beauty.js",
-      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -1914,8 +4630,19 @@
           129
         ],
         "text_band": "top",
-        "source_placement": "프로틴 아키텍처 크림 314494K"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 129,
+          "kind": "check",
+          "text": "프로틴 아키텍처 크림",
+          "x": 3,
+          "y": 2,
+          "w": 12,
+          "h": 7
+        }
+      ]
     },
     {
       "id": "v72-s069",
@@ -1940,7 +4667,7 @@
         131
       ],
       "chunk": "choice-notes-beauty.js",
-      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -1958,8 +4685,28 @@
           130
         ],
         "text_band": "top",
-        "source_placement": "비타민 크림 미스트 312739K 및 히알루론산 플러스 엑소좀 딥 샷 321013K 현행 동일 쪽"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 130,
+          "kind": "check",
+          "text": "비타민 크림 미스트",
+          "x": 5,
+          "y": 3,
+          "w": 12,
+          "h": 6
+        },
+        {
+          "page": 130,
+          "kind": "check",
+          "text": "히알루론산 플러스 엑소좀 딥 샷",
+          "x": 50,
+          "y": 3,
+          "w": 12,
+          "h": 6
+        }
+      ]
     },
     {
       "id": "v72-s070",
@@ -1982,7 +4729,7 @@
         133
       ],
       "chunk": "choice-notes-beauty.js",
-      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -2000,8 +4747,19 @@
           133
         ],
         "text_band": "top",
-        "source_placement": "롱제비티 아이·리치 크림 127573J/127571J 공통 광고"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 133,
+          "kind": "check",
+          "text": "롱제비티",
+          "x": 3,
+          "y": 3,
+          "w": 10,
+          "h": 6
+        }
+      ]
     },
     {
       "id": "v72-s072",
@@ -2029,7 +4787,7 @@
         135
       ],
       "chunk": "choice-notes-beauty.js",
-      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -2057,8 +4815,28 @@
           135
         ],
         "text_band": "top",
-        "source_placement": "인텐시브 스킨케어 / 시그니처 셀렉트 마스크 각 구역"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 134,
+          "kind": "check",
+          "text": "인텐시브 스킨케어",
+          "x": 3,
+          "y": 2,
+          "w": 10,
+          "h": 6
+        },
+        {
+          "page": 135,
+          "kind": "check",
+          "text": "시그니처 셀렉트 마스크",
+          "x": 3,
+          "y": 2,
+          "w": 10,
+          "h": 6
+        }
+      ]
     },
     {
       "id": "v72-s073",
@@ -2081,7 +4859,7 @@
         138
       ],
       "chunk": "choice-notes-beauty.js",
-      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -2099,8 +4877,19 @@
           138
         ],
         "text_band": "top",
-        "source_placement": "랩스 일루미네이팅 시스템 126219V, 126220V"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 138,
+          "kind": "check",
+          "text": "랩스 일루미네이팅 시스템",
+          "x": 3,
+          "y": 3,
+          "w": 12,
+          "h": 7
+        }
+      ]
     },
     {
       "id": "v72-s076",
@@ -2126,7 +4915,7 @@
         143
       ],
       "chunk": "choice-notes-beauty.js",
-      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -2144,8 +4933,50 @@
           143
         ],
         "text_band": "top",
-        "source_placement": "스튜디오 엔자임 파우더·프레셔스 토너·하이드레디 셀 앰플·엑토힐 시카 밤"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 143,
+          "kind": "check",
+          "text": "✓",
+          "x": 6.77,
+          "y": 2.12,
+          "w": 4.36,
+          "h": 2.76,
+          "color": "#171717"
+        },
+        {
+          "page": 143,
+          "kind": "check",
+          "text": "✓",
+          "x": 35.04,
+          "y": 2.12,
+          "w": 4.36,
+          "h": 2.76,
+          "color": "#171717"
+        },
+        {
+          "page": 143,
+          "kind": "check",
+          "text": "✓",
+          "x": 64.29,
+          "y": 2.12,
+          "w": 4.36,
+          "h": 2.76,
+          "color": "#171717"
+        },
+        {
+          "page": 143,
+          "kind": "check",
+          "text": "✓",
+          "x": 6.39,
+          "y": 52.06,
+          "w": 4.21,
+          "h": 2.76,
+          "color": "#171717"
+        }
+      ]
     },
     {
       "id": "v72-s077",
@@ -2163,7 +4994,7 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-beauty.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
+      "transcription_status": "원본 전체 보존 · 현행 매칭 또는 판독 확인 필요",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인"
     },
     {
@@ -2187,7 +5018,7 @@
         146
       ],
       "chunk": "choice-notes-beauty.js",
-      "transcription_status": "일부 표시 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -2205,8 +5036,40 @@
           146
         ],
         "text_band": "top",
-        "source_placement": "멀티 디펜스 UV 프로텍트 124822J, 톤업 글로우 크림 311434K; 기존 원형 표시 원본 보존"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 146,
+          "kind": "check",
+          "text": "✓",
+          "x": 5.26,
+          "y": 30.76,
+          "w": 3.61,
+          "h": 2.35,
+          "color": "#171717"
+        },
+        {
+          "page": 146,
+          "kind": "check",
+          "text": "✓",
+          "x": 46.62,
+          "y": 30.76,
+          "w": 3.61,
+          "h": 2.35,
+          "color": "#171717"
+        },
+        {
+          "page": 146,
+          "kind": "circle",
+          "text": "톤업 글로우 크림 기능성 표시 및 비건",
+          "x": 56.54,
+          "y": 40.59,
+          "w": 9.77,
+          "h": 12.88,
+          "color": "#171717"
+        }
+      ]
     },
     {
       "id": "v72-s086",
@@ -2233,7 +5096,7 @@
         157
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -2261,8 +5124,30 @@
           157
         ],
         "text_band": "top",
-        "source_placement": "원본 표시 위치에 대응하는 현행 카탈로그 페이지"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 156,
+          "kind": "check",
+          "text": "✓",
+          "x": 5.19,
+          "y": 31.18,
+          "w": 3.53,
+          "h": 2.59,
+          "color": "#171717"
+        },
+        {
+          "page": 157,
+          "kind": "check",
+          "text": "✓",
+          "x": 6.02,
+          "y": 2.24,
+          "w": 4.66,
+          "h": 3.29,
+          "color": "#171717"
+        }
+      ]
     },
     {
       "id": "v72-s090",
@@ -2289,7 +5174,7 @@
         164
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -2307,8 +5192,30 @@
           164
         ],
         "text_band": "top",
-        "source_placement": "원본 표시 위치에 대응하는 현행 카탈로그 페이지"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 164,
+          "kind": "check",
+          "text": "✓",
+          "x": 4.96,
+          "y": 1.88,
+          "w": 3.98,
+          "h": 2.59,
+          "color": "#171717"
+        },
+        {
+          "page": 164,
+          "kind": "check",
+          "text": "✓",
+          "x": 47.37,
+          "y": 44.59,
+          "w": 4.06,
+          "h": 2.65,
+          "color": "#171717"
+        }
+      ]
     },
     {
       "id": "v72-s092",
@@ -2343,7 +5250,7 @@
         168
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -2361,8 +5268,20 @@
           168
         ],
         "text_band": "top",
-        "source_placement": "원본 표시 위치에 대응하는 현행 카탈로그 페이지"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 168,
+          "kind": "check",
+          "text": "✓",
+          "x": 4.96,
+          "y": 44.71,
+          "w": 4.06,
+          "h": 2.65,
+          "color": "#171717"
+        }
+      ]
     },
     {
       "id": "v72-s093",
@@ -2386,7 +5305,7 @@
         169
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -2404,8 +5323,20 @@
           169
         ],
         "text_band": "top",
-        "source_placement": "원본 표시 위치에 대응하는 현행 카탈로그 페이지"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 169,
+          "kind": "check",
+          "text": "✓",
+          "x": 6.39,
+          "y": 1.76,
+          "w": 4.14,
+          "h": 2.71,
+          "color": "#171717"
+        }
+      ]
     },
     {
       "id": "v72-s094",
@@ -2434,7 +5365,7 @@
         173
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -2452,8 +5383,20 @@
           171
         ],
         "text_band": "top",
-        "source_placement": "원본 표시 위치에 대응하는 현행 카탈로그 페이지"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 171,
+          "kind": "check",
+          "text": "✓",
+          "x": 5.64,
+          "y": 1.76,
+          "w": 4.14,
+          "h": 2.71,
+          "color": "#171717"
+        }
+      ]
     },
     {
       "id": "v72-s095",
@@ -2480,7 +5423,7 @@
         174
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -2498,8 +5441,20 @@
           173
         ],
         "text_band": "top",
-        "source_placement": "원본 표시 위치에 대응하는 현행 카탈로그 페이지"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 173,
+          "kind": "check",
+          "text": "✓",
+          "x": 48.57,
+          "y": 52.06,
+          "w": 3.76,
+          "h": 2.59,
+          "color": "#171717"
+        }
+      ]
     },
     {
       "id": "v72-s097",
@@ -2521,7 +5476,7 @@
         177
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -2539,8 +5494,20 @@
           177
         ],
         "text_band": "top",
-        "source_placement": "원본 표시 위치에 대응하는 현행 카탈로그 페이지"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 177,
+          "kind": "check",
+          "text": "✓",
+          "x": 5.64,
+          "y": 1.76,
+          "w": 4.14,
+          "h": 2.71,
+          "color": "#171717"
+        }
+      ]
     },
     {
       "id": "v72-s098",
@@ -2571,7 +5538,7 @@
         179
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -2587,8 +5554,49 @@
           178
         ],
         "text_band": "top",
-        "source_placement": "원본 표시 위치에 대응하는 현행 카탈로그 페이지"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 178,
+          "kind": "text",
+          "text": "충분히 사용해주기",
+          "x": 69.17,
+          "y": 20.47,
+          "w": 21.05,
+          "h": 3.41
+        },
+        {
+          "page": 179,
+          "kind": "highlight",
+          "text": "립 밤 화이트치아씨드오일",
+          "x": 11.8,
+          "y": 81.0,
+          "w": 10.9,
+          "h": 1.35,
+          "color": "#f4a85e"
+        },
+        {
+          "page": 179,
+          "kind": "highlight",
+          "text": "립 밤 무향",
+          "x": 34.51,
+          "y": 83.0,
+          "w": 2.93,
+          "h": 1.41,
+          "color": "#f4a85e"
+        },
+        {
+          "page": 179,
+          "kind": "highlight",
+          "text": "컴플렉션 바 얼굴을 포함한 전신에 사용 가능한 온 가족 바솝",
+          "x": 60.38,
+          "y": 85.18,
+          "w": 30.83,
+          "h": 1.41,
+          "color": "#f4a85e"
+        }
+      ]
     },
     {
       "id": "v72-s099",
@@ -2615,7 +5623,7 @@
         181
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -2659,15 +5667,116 @@
           "pages": [
             180
           ]
+        },
+        {
+          "text": "(음식 재료 냄새 · 생선 등)",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            180
+          ]
+        },
+        {
+          "text": "온몸",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            180
+          ]
+        },
+        {
+          "text": "녹차 · 로즈마리",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            180
+          ]
+        },
+        {
+          "text": "안 자극 테스트: 제품의 성분이 눈에 닿았을 때 충혈, 눈물, 부종, 가려움 등의 이상 반응이 나타나는지, 혹은 각막에 손상을 주지는 않는지를 객관적으로 측정",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            181
+          ]
         }
       ],
       "inline_layout": {
         "text_pages": [
-          180
+          180,
+          181
         ],
         "text_band": "top",
-        "source_placement": "원본 표시 위치에 대응하는 현행 카탈로그 페이지"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 180,
+          "kind": "highlight",
+          "text": "UV 잔여감·끈적임·백탁 현상 없는 깔끔한 발림성",
+          "x": 50.9,
+          "y": 48.41,
+          "w": 37.82,
+          "h": 1.53,
+          "color": "#f4a85e"
+        },
+        {
+          "page": 180,
+          "kind": "underline",
+          "text": "UV 시카 콤플렉스 워터",
+          "x": 75.64,
+          "y": 45.82,
+          "w": 12.63,
+          "h": 0.18,
+          "color": "#c92024"
+        },
+        {
+          "page": 181,
+          "kind": "highlight",
+          "text": "로션 안 자극 테스트 완료",
+          "x": 64.14,
+          "y": 22.59,
+          "w": 6.84,
+          "h": 3.76,
+          "color": "#f4a85e"
+        },
+        {
+          "page": 181,
+          "kind": "highlight",
+          "text": "밀도 높은 리치 포밍 제형",
+          "x": 11.28,
+          "y": 40.0,
+          "w": 16.77,
+          "h": 1.71,
+          "color": "#f4a85e"
+        },
+        {
+          "page": 181,
+          "kind": "highlight",
+          "text": "올리브오일 추출 세라마이드",
+          "x": 72.63,
+          "y": 40.0,
+          "w": 18.87,
+          "h": 1.59,
+          "color": "#f4a85e"
+        },
+        {
+          "page": 181,
+          "kind": "highlight",
+          "text": "뉴트리라이트 캐모마일",
+          "x": 54.81,
+          "y": 44.71,
+          "w": 21.2,
+          "h": 1.71,
+          "color": "#f4a85e"
+        },
+        {
+          "page": 181,
+          "kind": "highlight",
+          "text": "영양을 선사",
+          "x": 54.06,
+          "y": 47.12,
+          "w": 16.02,
+          "h": 1.47,
+          "color": "#f4a85e"
+        }
+      ]
     },
     {
       "id": "v72-s101",
@@ -2685,7 +5794,7 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인",
       "confirmed_text": [
         {
@@ -2703,13 +5812,34 @@
           184
         ],
         "text_band": "top",
-        "source_placement": "원본 표시와 현행 제품 또는 동일 주제 페이지 대조"
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
       },
       "topic_pages": [
         184
       ],
       "topic_match": "암웨이 홈 제품 맵",
-      "topic_match_status": "section"
+      "topic_match_status": "section",
+      "spatial_marks": [
+        {
+          "page": 184,
+          "kind": "check",
+          "text": "✓",
+          "x": 52.63,
+          "y": 39.71,
+          "w": 3.16,
+          "h": 2.06,
+          "color": "#c92024"
+        },
+        {
+          "page": 184,
+          "kind": "text",
+          "text": "더 농축",
+          "x": 9.55,
+          "y": 42.12,
+          "w": 13.16,
+          "h": 2.47
+        }
+      ]
     },
     {
       "id": "v72-s102",
@@ -2735,7 +5865,7 @@
         187
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -2758,8 +5888,80 @@
           186
         ],
         "text_band": "top",
-        "source_placement": "원본 표시와 현행 제품 또는 동일 주제 페이지 대조"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 186,
+          "kind": "highlight",
+          "text": "강력한 세탁력",
+          "x": 8.27,
+          "y": 39.71,
+          "w": 24.36,
+          "h": 1.53,
+          "color": "orange"
+        },
+        {
+          "page": 186,
+          "kind": "highlight",
+          "text": "옷 본연의 색감을 살리고 신선한 향기 부여",
+          "x": 8.27,
+          "y": 41.76,
+          "w": 26.54,
+          "h": 1.47,
+          "color": "orange"
+        },
+        {
+          "page": 186,
+          "kind": "highlight",
+          "text": "심한 얼룩의 세탁 전처리",
+          "x": 8.27,
+          "y": 47.76,
+          "w": 34.96,
+          "h": 1.24,
+          "color": "orange"
+        },
+        {
+          "page": 186,
+          "kind": "highlight",
+          "text": "최상의 효과를 위해 따뜻한 물로 세탁",
+          "x": 8.27,
+          "y": 49.24,
+          "w": 22.18,
+          "h": 1.18,
+          "color": "orange"
+        },
+        {
+          "page": 187,
+          "kind": "highlight",
+          "text": "물세탁이 가능하고 색이 잘 안 빠지는 옷",
+          "x": 11.5,
+          "y": 48.24,
+          "w": 26.69,
+          "h": 1.29,
+          "color": "orange"
+        },
+        {
+          "page": 187,
+          "kind": "highlight",
+          "text": "커피, 와인, 과일, 주스 등의 얼룩 제거",
+          "x": 53.83,
+          "y": 39.71,
+          "w": 23.38,
+          "h": 1.47,
+          "color": "orange"
+        },
+        {
+          "page": 187,
+          "kind": "highlight",
+          "text": "염소계 표백제와 함께 사용 금지",
+          "x": 53.83,
+          "y": 67.88,
+          "w": 18.87,
+          "h": 1.18,
+          "color": "orange"
+        }
+      ]
     },
     {
       "id": "v72-s103",
@@ -2787,7 +5989,7 @@
         189
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -2803,8 +6005,60 @@
           189
         ],
         "text_band": "top",
-        "source_placement": "원본 표시와 현행 동일 제품 또는 동일 주제 확인"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 188,
+          "kind": "highlight",
+          "text": "이유식 등의 단백질 얼룩 제거",
+          "x": 8.2,
+          "y": 45.82,
+          "w": 37.67,
+          "h": 3.35,
+          "color": "orange"
+        },
+        {
+          "page": 188,
+          "kind": "highlight",
+          "text": "별도의 섬유유연제 없이 사용 가능",
+          "x": 8.2,
+          "y": 62.35,
+          "w": 36.84,
+          "h": 1.47,
+          "color": "orange"
+        },
+        {
+          "page": 189,
+          "kind": "highlight",
+          "text": "2~3회의 반복 사용 가능",
+          "x": 53.76,
+          "y": 47.47,
+          "w": 37.89,
+          "h": 3.29,
+          "color": "orange"
+        },
+        {
+          "page": 189,
+          "kind": "highlight",
+          "text": "내부 비닐 포장째 보관",
+          "x": 11.5,
+          "y": 83.76,
+          "w": 37.37,
+          "h": 5.29,
+          "color": "orange"
+        },
+        {
+          "page": 189,
+          "kind": "underline",
+          "text": "SA8 프리워시 스프레이 세제",
+          "x": 11.58,
+          "y": 10.06,
+          "w": 26.17,
+          "h": 0.24,
+          "color": "red"
+        }
+      ]
     },
     {
       "id": "v72-s104",
@@ -2826,7 +6080,7 @@
         191
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "일부 문구 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -2865,6 +6119,55 @@
           "pages": [
             191
           ]
+        },
+        {
+          "text": "생태계에 딱 맞게",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            190
+          ]
+        },
+        {
+          "text": "하천의 미생물에 의해 물과 이산화탄소로 분해.",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            190
+          ]
+        },
+        {
+          "text": "L.O.C + 하천 = H₂O + CO₂",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            190
+          ]
+        },
+        {
+          "text": "신발장, 창문, 거울",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            191
+          ]
+        },
+        {
+          "text": "흰 운동화",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            191
+          ]
+        },
+        {
+          "text": "수전 (스텐수전)",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            191
+          ]
+        },
+        {
+          "text": "요리 후 기름 때, 주방",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            191
+          ]
         }
       ],
       "inline_layout": {
@@ -2873,13 +6176,45 @@
           191
         ],
         "text_band": "top",
-        "source_placement": "원본 표시와 현행 제품 또는 동일 주제 페이지 대조"
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
       },
       "topic_pages": [
         190
       ],
       "topic_match": "L.O.C. 표면 세정용 제품",
-      "topic_match_status": "section"
+      "topic_match_status": "section",
+      "spatial_marks": [
+        {
+          "page": 190,
+          "kind": "highlight",
+          "text": "우수한 효과만큼 뛰어난 생분해력",
+          "x": 28.05,
+          "y": 19.24,
+          "w": 40.6,
+          "h": 1.35,
+          "color": "orange"
+        },
+        {
+          "page": 190,
+          "kind": "highlight",
+          "text": "고농축 L.O.C.는 경제적이면서도 우수한 세정력",
+          "x": 44.81,
+          "y": 85.76,
+          "w": 32.93,
+          "h": 1.18,
+          "color": "orange"
+        },
+        {
+          "page": 190,
+          "kind": "check",
+          "text": "L.O.C. 표제",
+          "x": 7.07,
+          "y": 5.94,
+          "w": 7.89,
+          "h": 4.41,
+          "color": "black"
+        }
+      ]
     },
     {
       "id": "v72-s105",
@@ -2904,8 +6239,36 @@
         192
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
-      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요"
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
+      "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
+      "confirmed_text": [
+        {
+          "text": "총 3층",
+          "status": "원본 필기 육안 확인",
+          "pages": [
+            192
+          ]
+        }
+      ],
+      "spatial_marks": [
+        {
+          "page": 192,
+          "kind": "highlight",
+          "text": "L.O.C.에 최적화한 표면 세정용 3중 구조 수세미",
+          "x": 64.59,
+          "y": 29.35,
+          "w": 23.98,
+          "h": 3.18,
+          "color": "orange"
+        }
+      ],
+      "inline_layout": {
+        "text_pages": [
+          192
+        ],
+        "text_band": "top",
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      }
     },
     {
       "id": "v72-s107",
@@ -2935,7 +6298,7 @@
         197
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 체크표시 확인 · 원본 전체 보존",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -2953,8 +6316,30 @@
           196
         ],
         "text_band": "top",
-        "source_placement": "원본 표시와 현행 제품 또는 동일 주제 페이지 대조"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 196,
+          "kind": "check",
+          "text": "디쉬 드랍스 식기 세정제",
+          "x": 20.4,
+          "y": 5.63,
+          "w": 17.0,
+          "h": 9.86,
+          "color": "black"
+        },
+        {
+          "page": 196,
+          "kind": "check",
+          "text": "디쉬 드랍스 과일 채소 세정제",
+          "x": 56.8,
+          "y": 5.79,
+          "w": 17.0,
+          "h": 9.7,
+          "color": "black"
+        }
+      ]
     },
     {
       "id": "v72-s112",
@@ -2982,7 +6367,7 @@
         207
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -3000,7 +6385,7 @@
           207
         ],
         "text_band": "top",
-        "source_placement": "엣모스피어 스카이 120539K 제품 본문"
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
       }
     },
     {
@@ -3019,7 +6404,7 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
+      "transcription_status": "원본 전체 보존 · 현행 매칭 또는 판독 확인 필요",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인"
     },
     {
@@ -3038,7 +6423,7 @@
       "sku_matches": [],
       "current_pages": [],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 이미지 보존 · 손글씨 텍스트 판독 중",
+      "transcription_status": "원본 전체 보존 · 현행 매칭 또는 판독 확인 필요",
       "match_status": "제품코드 미연결 · 학습 보관함에서 확인"
     },
     {
@@ -3069,7 +6454,7 @@
         217
       ],
       "chunk": "choice-notes-home.js",
-      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -3087,7 +6472,7 @@
           217
         ],
         "text_band": "top",
-        "source_placement": "이스프링 정수기 122941K/122940K 제품 본문"
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
       }
     },
     {
@@ -3114,7 +6499,7 @@
         229
       ],
       "chunk": "choice-notes-other.js",
-      "transcription_status": "일부 표시 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -3152,8 +6537,40 @@
           229
         ],
         "text_band": "top",
-        "source_placement": "발효 어진미 세트 329845K, 초사리 곱창 돌김 341788K, 미식 혼합곡 세트 341653K; 삼색통깨세트 341443K 미매칭 원본 보존"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 229,
+          "kind": "check",
+          "text": "정기품 미식 혼합곡 세트",
+          "x": 4.0,
+          "y": 50.08,
+          "w": 7.0,
+          "h": 4.23,
+          "color": "black"
+        },
+        {
+          "page": 227,
+          "kind": "check",
+          "text": "정기품 초사리 곱창 돌김",
+          "x": 50.0,
+          "y": 4.69,
+          "w": 7.0,
+          "h": 3.91,
+          "color": "black"
+        },
+        {
+          "page": 226,
+          "kind": "check",
+          "text": "정기품 발효 어진미 세트",
+          "x": 45.6,
+          "y": 5.01,
+          "w": 6.4,
+          "h": 3.76,
+          "color": "black"
+        }
+      ]
     },
     {
       "id": "v72-s123",
@@ -3186,7 +6603,7 @@
         230
       ],
       "chunk": "choice-notes-other.js",
-      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -3204,8 +6621,20 @@
           227
         ],
         "text_band": "top",
-        "source_placement": "초사리 전통김 316484K"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 227,
+          "kind": "check",
+          "text": "정기품 초사리 전통김",
+          "x": 4.0,
+          "y": 49.92,
+          "w": 6.8,
+          "h": 4.38,
+          "color": "black"
+        }
+      ]
     },
     {
       "id": "v72-s125",
@@ -3234,7 +6663,7 @@
         231
       ],
       "chunk": "choice-notes-other.js",
-      "transcription_status": "원본 체크표시 확인 · 재작성 반영 · 원본 전체 보존",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -3252,8 +6681,30 @@
           228
         ],
         "text_band": "top",
-        "source_placement": "선홍소금 323978K, 송화소금 329018K"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 228,
+          "kind": "check",
+          "text": "정기품 설홍소금",
+          "x": 4.0,
+          "y": 50.23,
+          "w": 5.6,
+          "h": 3.76,
+          "color": "black"
+        },
+        {
+          "page": 228,
+          "kind": "check",
+          "text": "정기품 송화소금",
+          "x": 46.0,
+          "y": 50.23,
+          "w": 5.6,
+          "h": 3.76,
+          "color": "black"
+        }
+      ]
     },
     {
       "id": "v72-s127",
@@ -3278,7 +6729,7 @@
         237
       ],
       "chunk": "choice-notes-other.js",
-      "transcription_status": "일부 표시 재작성 · 원본 전체 보존 · 나머지 판독 중",
+      "transcription_status": "원본 대조 완료 · 확인된 필기/강조 표시 반영 · 추가 확인 항목 원본 보존",
       "match_status": "제품코드 일치, 개별 필기 적용 범위 추가 확인 필요",
       "confirmed_text": [
         {
@@ -3296,8 +6747,30 @@
           237
         ],
         "text_band": "top",
-        "source_placement": "노브스갈라 유기농 엑스트라버진 올리브유 276311K, 옆 글씨 판독 중"
-      }
+        "source_placement": "기존 원본 학습필기·현행 제품/주제 직접 대조"
+      },
+      "spatial_marks": [
+        {
+          "page": 237,
+          "kind": "check",
+          "text": "노브스갈라 유기농 엑스트라버진 올리브유",
+          "x": 3.6,
+          "y": 50.08,
+          "w": 6.8,
+          "h": 4.38,
+          "color": "black"
+        },
+        {
+          "page": 237,
+          "kind": "highlight",
+          "text": "저온 압착한 100% 엑스트라버진 오일",
+          "x": 8.0,
+          "y": 76.53,
+          "w": 32.0,
+          "h": 1.88,
+          "color": "orange"
+        }
+      ]
     }
   ],
   "page_hotspots": {
