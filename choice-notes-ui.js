@@ -7,14 +7,14 @@ let inlineOn=false,inlineFocus=null;
 function setInline(on,ids=null){inlineOn=on;$('notesSourceLabel').hidden=!on;inlineFocus=ids?.length?new Set(ids):null;book.classList.toggle('inline-ink',on);$('allNotes').setAttribute('aria-pressed',String(on));$('allNotes').textContent=on?'✎ 필기 ON':'✎ 필기 OFF';renderInline();}
 function sourceButton(n){let b=noteBtn('원본',e=>{e.stopPropagation();showNotes([n.id],n.label+' · 원본 필기',false)},'ink-source');return b}
 function noteBand(f,position){let band=elem('section','ink-band ink-'+position);band.setAttribute('aria-label',position==='top'?'상단 손글씨 필기':'하단 손글씨 필기');return band}
-function noteTextBlock(n,page){let block=elem('div','ink-block');for(const t of n.confirmed_text||[]){if(t.pages&&!t.pages.includes(page))continue;const p=elem('p','ink-red',t.text);if(t.kind==='check'){p.style.color='#171717';p.style.fontFamily='ChoicePen, sans-serif';p.style.fontWeight='700';p.setAttribute('aria-label','원본 체크표시 '+(t.count||1)+'개')}block.append(p)}block.append(sourceButton(n));return block}
+function noteTextBlock(n,page){let block=elem('div','ink-block');for(const t of n.confirmed_text||[]){if(t.pages&&!t.pages.includes(page))continue;if((n.spatial_marks||[]).some(m=>m.page===page&&m.kind==='text'&&m.text.trim()===t.text.trim()))continue;const p=elem('p','ink-red',t.text);if(t.kind==='check'){p.style.color='#171717';p.style.fontFamily='ChoicePen, sans-serif';p.style.fontWeight='700';p.setAttribute('aria-label','원본 체크표시 '+(t.count||1)+'개')}block.append(p)}block.append(sourceButton(n));return block}
 function redrawBlock(n){let block=elem('div','ink-grid');let im=elem('img','ink-diagram');im.src='choice-note-barrel.svg?v=plain';im.alt='최소량의 법칙 도식';let txt=elem('div','ink-diagram-text','최소량의 법칙');txt.append(sourceButton(n));block.append(im,txt);return block}
 const NS='http://www.w3.org/2000/svg';
 const svgEl=(tag,attrs={})=>{let e=document.createElementNS(NS,tag);for(let[k,v] of Object.entries(attrs))e.setAttribute(k,String(v));return e};
 function overlayFor(n,p){return (n.spatial_marks||[]).filter(t=>t.page===p)}
 function syncPageOverlays(){for(const f of book.querySelectorAll('figure')){const im=f.querySelector(':scope > img'),ov=f.querySelector(':scope > .page-ink-overlay');if(!im||!ov)continue;ov.style.top=im.offsetTop+'px';ov.style.left=im.offsetLeft+'px';ov.style.width=im.offsetWidth+'px';ov.style.height=im.offsetHeight+'px'}}
 function addSpatialLayer(f,marks){if(!marks.length)return;const svg=svgEl('svg',{class:'page-ink-overlay',viewBox:'0 0 1000 1278.2','aria-label':'원본 필기 위치에 옮긴 강조 표시',role:'img'});const title=svgEl('title');title.textContent=marks.map(t=>t.text).filter(Boolean).join(' · ');svg.append(title);
- for(const m of marks){const x=m.x*10,y=m.y*12.782,w=m.w*10,h=m.h*12.782;const hue=m.color==='black'?'#171717':m.color==='blue'?'#2456a0':'#ac2026';let e;
+ for(const m of marks){const x=m.x*10,y=m.y*12.782,w=m.w*10,h=m.h*12.782;const hue=(m.color==='black'||m.color==='#171717')?'#171717':m.color==='blue'?'#2456a0':'#ac2026';let e;
  if(m.kind==='highlight')e=svgEl('rect',{x,y,width:w,height:h,rx:Math.min(h/2,7),fill:'#ffc247',opacity:.29});
  else if(m.kind==='circle')e=svgEl('ellipse',{cx:x+w/2,cy:y+h/2,rx:w/2,ry:h/2,fill:'none',stroke:hue,'stroke-width':3.4});
  else if(m.kind==='underline')e=svgEl('path',{d:`M${x} ${y+h/2} Q${x+w*.5} ${y+h*.67} ${x+w} ${y+h/2}`,fill:'none',stroke:hue,'stroke-width':3.6,'stroke-linecap':'round'});
@@ -35,7 +35,7 @@ function renderInline(){
   for(const id of ids){let n=notesById.get(id);if(!n)continue;let l=n.inline_layout;marks.push(...overlayFor(n,page));
    let isText=(n.confirmed_text?.length||0)>0&&(!l?.text_pages||l.text_pages.includes(page));
    let isRedraw=!!n.redraw&&(l?.redraw_page===page||(!l?.redraw_page&&ids.includes(n.id)));
-   if(isText){let b=noteTextBlock(n,page);(l?.text_band==='bottom'?bottom:top).append(b)}
+   if(isText){let b=noteTextBlock(n,page);(l?.text_band==='bottom'||!b.querySelector('p')?bottom:top).append(b)}
    if(isRedraw){(l?.redraw_band==='top'?top:bottom).append(redrawBlock(n))}
    if(!isText&&!isRedraw&&(pageNotes(page).includes(id)||overlayFor(n,page).length)){const pending=elem('div','ink-pending');pending.append(sourceButton(n));bottom.append(pending)}
    if(inlineFocus?.has(id)){if(isText)top.classList.add('is-focus');if(isRedraw)bottom.classList.add('is-focus')}
