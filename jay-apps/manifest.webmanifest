@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "JAY 앱 모음",
+  "short_name": "JAY 앱",
+  "lang": "ko",
+  "description": "발표 라이브러리, 센트럴팀 공지, 센트럴팀 음원 개인 바로가기 모음",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#0f2f43",
+  "background_color": "#f6f8f8",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
