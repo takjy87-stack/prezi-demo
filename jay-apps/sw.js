@@ -1,5 +1,5 @@
 // Cache only this launcher's own files; no external target app content is cached.
-const CACHE='jay-public-launcher-shell-v4-schedule-20261231';
+const CACHE='jay-public-launcher-shell-v5-feedback-20270101';
 const ROOT=new URL('./',self.location.href);
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
 const URLS=FILES.map(name=>new URL(name,ROOT).href);

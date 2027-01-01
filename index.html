@@ -635,5 +635,71 @@ if(location.protocol==='file:'){document.getElementById('modeLabel').hidden=fals
  }).catch(err=>{loadFailed=true;console.warn("검색 색인 로드 실패",err);if(input.value.trim())runSearch();});
 })();
 </script>
+<!-- JAY universal feedback v1 -->
+<style id="jay-feedback-style">
+.jay-feedback-fab{position:fixed;right:calc(12px + env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:800;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border:1px solid #94b9a8;border-radius:999px;background:#245343;color:#fff!important;box-shadow:0 5px 18px #142f3255;font:700 13px/1.2 system-ui,sans-serif;text-decoration:none!important;white-space:nowrap}
+.jay-feedback-fab:focus-visible,.jay-schedule-request:focus-visible{outline:3px solid #76cdb5;outline-offset:3px}
+.jay-feedback-fab:hover{background:#376c59}
+body.jay-feedback-enabled #viewer:not([hidden]){box-sizing:border-box;padding-bottom:calc(56px + env(safe-area-inset-bottom,0px))}
+body.jay-feedback-enabled .footer,body.jay-feedback-enabled .site-footer,body.jay-feedback-enabled>.wrap{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+body.jay-feedback-enabled main#home{scroll-padding-bottom:70px;padding-bottom:70px}
+.jay-schedule-request{display:inline-block;margin:8px 0;font-weight:700;font-size:13px;color:#245343}
+.jay-feedback-fab[hidden],#open-add-req[hidden]{display:none!important}
+@media(max-width:360px){.jay-feedback-fab{font-size:12px;padding:0 10px;right:8px}}
+</style>
+<script id="jay-feedback-script" data-jay-page="발표 라이브러리">
+(()=>{'use strict';
+ if(window.self!==window.top||document.getElementById('jay-feedback'))return;
+ const base='https://docs.google.com/forms/d/e/1FAIpQLSd6nzfuZkpB_ZojWkK-kx5dWKaNlYb9anfU4taBzZiaPsQL_w/viewform';
+ const clean=s=>String(s||'').replace(/\s+/g,' ').trim().slice(0,110);
+ const get=(d,id)=>{const e=d?.getElementById(id);return e&&!e.hidden&&e.getClientRects().length?clean(e.textContent):''};
+ const pageName=document.currentScript?.dataset.jayPage||clean(document.title)||'JAY 앱';
+ function source(){
+   let a=[pageName];try{
+     let d=document;
+     const title=get(d,'viewerTitle');
+     if(title)a.push(title);
+     else if(!d.getElementById('home')?.hidden){const cat=get(d,'categoryCurrent');if(cat)a.push(cat)}
+     const f=d.getElementById('deckFrame');
+     if(f&&!d.getElementById('viewer')?.hidden&&f.contentDocument){
+       d=f.contentDocument;
+       const current=get(d,'current')||get(d,'title');
+       const sub=d.getElementById('frame');
+       if(current&&sub&&!d.getElementById('viewer')?.hidden){a.push(current);if(sub.contentDocument)d=sub.contentDocument}
+     }
+     const dpath=d.location?.pathname||'';
+     if(dpath.includes('health-guide-v3.html')||pageName==='나를 위한 건강 가이드'){
+       const detail=d.getElementById('v40-detail');
+       if(detail?.getClientRects().length){
+         const own=detail.querySelector('.v40-own strong');if(own)a.push('타사 비교: '+clean(own.textContent));
+       }
+     }else{
+       for(const id of ['pageLabel','state','topic','qnum']){
+         const t=get(d,id);if(t&&t.length<80&&!a.includes(t))a.push(t)
+       }
+     }
+   }catch(e){}
+   return Array.from(new Set(a.filter(Boolean))).join(' / ').slice(0,240);
+ }
+ function url(s){
+   const u=new URL(base);u.searchParams.set('usp','pp_url');
+   u.searchParams.set('entry.1176180001','[추가·수정 요청] '+s);
+   u.searchParams.set('entry.145654931','기타');return String(u);
+ }
+ const a=document.createElement('a');
+ a.id='jay-feedback';a.className='jay-feedback-fab';a.textContent='+ 추가·수정 요청';
+ a.target='_blank';a.rel='noopener noreferrer';
+ a.setAttribute('aria-label','현재 페이지 추가 또는 수정 요청 (새 탭)');
+ const update=()=>{a.href=url(source())};
+ for(const event of ['click','focus','pointerenter','contextmenu'])a.addEventListener(event,update);
+ window.addEventListener('hashchange',update);
+ document.getElementById('deckFrame')?.addEventListener('load',update);
+ document.body.classList.add('jay-feedback-enabled');document.body.append(a);update();
+ document.querySelectorAll('[data-jay-source]').forEach(e=>{e.href=url(e.dataset.jaySource);e.addEventListener('click',()=>{e.href=url(e.dataset.jaySource)})});
+ const orig=document.getElementById('open-add-req');if(orig)orig.hidden=true;
+ document.addEventListener('fullscreenchange',()=>{a.hidden=!!document.fullscreenElement&&document.fullscreenElement.tagName==='IFRAME'});
+})();
+</script>
+
 </body>
 </html>
