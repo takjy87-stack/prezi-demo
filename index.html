@@ -176,11 +176,14 @@ body.viewing{overflow:hidden}
 
 /* Minimal copy layout; functionality and accessible controls retained. */
 .pill[hidden],#heroDesc[hidden]{display:none!important}.category-kicker,.category-foot{justify-content:flex-end}
+
+/* Owner-only newsroom link, no briefing content in public library. */
+.library-header-links{display:flex;align-items:center;gap:10px}.newsroom-link{border:1px solid #a4e0c855;color:#e3f3e9;border-radius:8px;padding:8px 12px;font-size:12px;white-space:nowrap;font-weight:700}.newsroom-link:hover{background:#a4e0c81a}.newsroom-link span{color:#a4e0c8}@media(max-width:540px){.newsroom-link{font-size:11px;padding:6px 8px}.site-header .wordmark{font-size:10px;gap:5px}.site-header .mark{width:28px;height:28px}.library-header-links{gap:5px}.site-header{gap:6px}}
 </style>
 </head>
 <body>
 <main id="home" class="wrap">
-  <header class="site-header"><div class="wordmark"><span class="mark" aria-hidden="true">◎</span><span>JAY / PRESENTATION STUDIO</span></div><div class="pill" id="modeLabel" hidden>오프라인 실행</div></header>
+  <header class="site-header"><div class="wordmark"><span class="mark" aria-hidden="true">◎</span><span>JAY / PRESENTATION STUDIO</span></div><div class="library-header-links"><a class="newsroom-link" href="https://jay-morning-newsroom.jaytak.chatgpt.site" target="_blank" rel="noopener">아침 신문 브리핑 <span>↗</span></a><div class="pill" id="modeLabel" hidden>오프라인 실행</div></div></header>
   <section id="presentationSearch" class="search-bar" aria-label="발표 통합 검색">
     <div class="search-inner" id="searchBox">
       <div class="search-field">
