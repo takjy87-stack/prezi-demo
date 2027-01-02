@@ -183,7 +183,7 @@ body.viewing{overflow:hidden}
 </head>
 <body>
 <main id="home" class="wrap">
-  <header class="site-header"><div class="wordmark"><span class="mark" aria-hidden="true">◎</span><span>JAY / PRESENTATION STUDIO</span></div><div class="library-header-links"><a class="newsroom-link" href="https://jay-morning-newsroom.jaytak.chatgpt.site" target="_blank" rel="noopener">아침 신문 브리핑 <span>↗</span></a><div class="pill" id="modeLabel" hidden>오프라인 실행</div></div></header>
+  <header class="site-header"><div class="wordmark"><span class="mark" aria-hidden="true">◎</span><span>JAY / PRESENTATION STUDIO</span></div><div class="library-header-links"><div class="pill" id="modeLabel" hidden>오프라인 실행</div></div></header>
   <section id="presentationSearch" class="search-bar" aria-label="발표 통합 검색">
     <div class="search-inner" id="searchBox">
       <div class="search-field">
@@ -244,7 +244,7 @@ microbiome:`<svg viewBox="0 0 500 240" preserveAspectRatio="xMidYMid slice" aria
 };
 const labels={intro:"AMWAY / BUSINESS GUIDE",products:"PRODUCT / PRESENTATION",choice:"CATALOG / WINTER 2026",business:"STRUCTURE / STORY MAP",health:"MENSPIRE / HEALTH TALK",nutritionguide:"NUTRITION / GUIDE",nutritionconsult:"WELLNESS / CONSULTATION",microbiome:"MICROBIOME / FIELD"};
 const NAV_GROUPS=[
- {id:"business",number:"01",title:"사업",en:"BUSINESS",intro:"사업설명과 사업 알아보기",desc:"삶의 구조에서 사업의 구조까지. 마케팅 스토리와 시스템을 한곳에서.",accent:"#94ddde",bg:"#142d3c",art:"business"},
+ {id:"business",number:"01",title:"사업",en:"BUSINESS",intro:"사업설명·사업 알아보기·아침 신문 브리핑",desc:"삶의 구조에서 사업의 구조까지. 마케팅 스토리와 시스템을 한곳에서.",accent:"#94ddde",bg:"#142d3c",art:"business"},
  {id:"health",number:"02",title:"건강 강의",en:"HEALTH",intro:"건강·영양 이야기와 상담",desc:"간 건강, 장 건강, 생활습관과 나를 위한 건강 상담을 만나보세요.",accent:"#b7e4cd",bg:"#23483b",art:"nutritionconsult"},
  {id:"product",number:"03",title:"제품·카탈로그",en:"PRODUCT",intro:"제품별 발표와 최신 초이스",desc:"제품 강의와 최신 카탈로그, 공부하며 남긴 필기를 한곳에.",accent:"#e6bb93",bg:"#403725",art:"products"}
 ];
@@ -256,17 +256,18 @@ function makeCards(groupId=null){
  heading.textContent=group?group.title:"발표 라이브러리";
  desc.textContent=group?group.desc:"";
  desc.hidden=!group;
- document.getElementById("deckCount").textContent=String(list.length).padStart(2,"0");
+ document.getElementById("deckCount").textContent=String(list.length+(!group||group.id==="business"?1:0)).padStart(2,"0");
  document.getElementById("library-title").textContent=group?"발표":"카테고리";
 
  const crumb=document.getElementById("categoryCrumb");crumb.hidden=!group;
  document.getElementById("categoryCurrent").textContent=group?group.title:"";
  cards.className=group?"category-decks":"category-grid";
  const card=(d,i)=>'<a href="#'+h(d.id)+'" class="card" data-deck="'+h(d.id)+'" style="--accent:'+h(d.accent||"#b0dbcf")+';--art-bg:'+h(d.artBg||"#254039")+'"><div class="art">'+(art[d.art]||art.business)+'<span class="ordinal">'+String(i+1).padStart(2,"0")+'</span><span class="art-label">'+h(labels[d.art]||"PRESENTATION")+'</span></div><div class="card-body"><p class="category">'+h(d.category)+'</p><h3>'+h(d.title)+'</h3><p class="summary">'+h(d.summary)+'</p><div class="metadata">'+d.meta.map(m=>'<span class="meta">'+h(m)+'</span>').join("")+'</div><div class="card-footer"><span>발표 시작</span><span class="circle" aria-hidden="true">↗</span></div></div></a>';
- if(group){cards.innerHTML=list.map(d=>card(d,deckList.indexOf(d))).join("");return}
+ if(group){cards.innerHTML=list.map(d=>card(d,deckList.indexOf(d))).join("");
+  if(group.id==="business")cards.insertAdjacentHTML("beforeend",'<a class="card newsroom-card" href="https://jay-morning-newsroom.jaytak.chatgpt.site" target="_blank" rel="noopener" style="--accent:#a4e0c8;--art-bg:#19372f"><div class="art"><svg viewBox="0 0 320 160" aria-hidden="true" width="100%" height="100%"><rect x="74" y="28" width="172" height="102" rx="8" fill="none" stroke="#a4e0c8" stroke-width="2"/><path d="M93 48h134M93 57h134" stroke="#a4e0c8" stroke-width="2"/><rect x="93" y="68" width="62" height="43" rx="3" fill="#a4e0c8" opacity=".35"/><path d="M167 73h59M167 84h59M167 95h42M93 119h134" stroke="#a4e0c8" stroke-width="2" opacity=".75"/></svg><span class="ordinal">03</span><span class="art-label">NEWS / DAILY</span></div><div class="card-body"><p class="category">개인용 뉴스룸</p><h3>아침 신문 브리핑</h3><p class="summary">날짜별 주요 뉴스와 사업 인사이트</p><div class="metadata"><span class="meta">매일 업데이트</span><span class="meta">개인용</span></div><div class="card-footer"><span>뉴스룸 열기</span><span class="circle" aria-hidden="true">↗</span></div></div></a>');return}
  cards.innerHTML=NAV_GROUPS.filter(g=>deckList.some(d=>d.group===g.id)).map(g=>{
   const entries=deckList.filter(d=>d.group===g.id);
-  return '<a href="'+categoryHref(g.id)+'" class="card category-entry" data-category="'+g.id+'" style="--accent:'+g.accent+';--art-bg:'+g.bg+'"><div class="category-art" aria-hidden="true">'+(art[g.art]||art.business)+'<span class="category-number">'+g.number+'</span></div><div class="category-entry-body"><div class="category-kicker"><span>'+entries.length+'개 자료</span></div><h3>'+h(g.title)+'</h3><p class="category-intro">'+h(g.intro)+'</p><div class="category-foot"><span class="category-arrow" aria-hidden="true">→</span></div></div></a>';
+  return '<a href="'+categoryHref(g.id)+'" class="card category-entry" data-category="'+g.id+'" style="--accent:'+g.accent+';--art-bg:'+g.bg+'"><div class="category-art" aria-hidden="true">'+(art[g.art]||art.business)+'<span class="category-number">'+g.number+'</span></div><div class="category-entry-body"><div class="category-kicker"><span>'+(entries.length+(g.id==="business"?1:0))+'개 자료</span></div><h3>'+h(g.title)+'</h3><p class="category-intro">'+h(g.intro)+'</p><div class="category-foot"><span class="category-arrow" aria-hidden="true">→</span></div></div></a>';
  }).join("");
 }
 let active=null,objectURL=null;
