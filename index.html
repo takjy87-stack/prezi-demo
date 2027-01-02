@@ -336,13 +336,29 @@ document.getElementById("presentFullscreen").addEventListener("click",async()=>{
 frame.addEventListener("load",()=>{if(refreshSearchScope)refreshSearchScope();if(!active)return;frame.focus({preventScroll:true});if(pendingJump&&pendingJump.id===active){const p=pendingJump;pendingJump=null;if(applyDeckJump)applyDeckJump(deckById(active),p.key);}});
 window.addEventListener("hashchange",route);
 
+// Keep presenter remotes working even when the library toolbar, rather than the iframe, owns keyboard focus.
 window.addEventListener('keydown',e=>{
- if(home.hidden || e.ctrlKey || e.altKey || e.metaKey) return;
- if(e.target && (e.target.tagName==='INPUT' || e.target.tagName==='TEXTAREA' || e.target.isContentEditable)) return;
+ if(e.defaultPrevented || e.ctrlKey || e.altKey || e.metaKey) return;
+ if(e.target && (e.target.tagName==='INPUT' || e.target.tagName==='TEXTAREA' || e.target.tagName==='SELECT' || e.target.isContentEditable)) return;
+ const legacy={13:'Enter',32:' ',33:'PageUp',34:'PageDown',35:'End',36:'Home',37:'ArrowLeft',38:'ArrowUp',39:'ArrowRight',40:'ArrowDown'};
+ const codeKeys={Space:' ',NumpadEnter:'Enter',PageDown:'PageDown',PageUp:'PageUp',ArrowLeft:'ArrowLeft',ArrowRight:'ArrowRight',ArrowUp:'ArrowUp',ArrowDown:'ArrowDown',Home:'Home',End:'End'};
+ const k=e.key==='Spacebar'?' ':((e.key&&e.key!=='Unidentified')?e.key:(codeKeys[e.code]||legacy[e.keyCode]||''));
  const ks=['ArrowRight','ArrowDown','PageDown','ArrowLeft','ArrowUp','PageUp'];
- if(!ks.includes(e.key)) return;
+ if(home.hidden){
+  if(!['business','intro','health','health-core12','microbiome'].includes(active))return;
+  if(![...ks,'Home','End',' ','Enter'].includes(k))return;
+  if([' ','Enter'].includes(k)&&e.target?.closest('button,a,[role=button]'))return;
+  try{
+   const doc=frame.contentDocument,win=frame.contentWindow;
+   if(!doc||!win)return;
+   const forwarded=new win.KeyboardEvent('keydown',{key:k,code:e.code||'',bubbles:true,cancelable:true,repeat:e.repeat});
+   if(!doc.dispatchEvent(forwarded)){e.preventDefault();frame.focus({preventScroll:true});}
+  }catch(_){/* Never break controls for an external deck. */}
+  return;
+ }
+ if(!ks.includes(k)) return;
  const nodes=[...document.querySelectorAll('#cards .card')]; if(!nodes.length) return;
- e.preventDefault(); const i=nodes.indexOf(document.activeElement); const dir=['ArrowLeft','ArrowUp','PageUp'].includes(e.key)?-1:1;
+ e.preventDefault(); const i=nodes.indexOf(document.activeElement); const dir=['ArrowLeft','ArrowUp','PageUp'].includes(k)?-1:1;
  nodes[i<0?(dir>0?0:nodes.length-1):(i+dir+nodes.length)%nodes.length].focus();
 });
 if(location.protocol==='file:'){document.getElementById('modeLabel').hidden=false;document.getElementById('modeGuide').textContent='외부 영상 외 인터넷 연결 없이 사용 가능';}makeCards();route();
